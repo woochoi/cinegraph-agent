@@ -1,0 +1,92 @@
+{"model": "gpt-5.6-luna", "doc": "마더 (2009년 영화)", "input_tokens": 3075, "output_tokens": 4861, "usd": 0.006448199999999999, "seconds": 33.5, "prompt": "v1"}
+{"model": "claude-haiku-5-5", "doc": "마더 (2009년 영화)", "input_tokens": 5105, "output_tokens": 11505, "usd": 0.006263, "seconds": 40.7, "prompt": "v1"}
+{"model": "claude-opus-5-6", "doc": "마더 (2009년 영화)", "input_tokens": 5155, "output_tokens": 5636, "usd": 0.13334, "seconds": 42.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "최우식", "input_tokens": 2588, "output_tokens": 1833, "usd": 0.0027172, "seconds": 14.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "백상예술대상", "input_tokens": 1357, "output_tokens": 49, "usd": 0.00033020000000000006, "seconds": 2.1, "prompt": "v1"}
+{"model": "claude-opus-5-6", "doc": "최우식", "input_tokens": 4681, "output_tokens": 1543, "usd": 0.049584, "seconds": 11.4, "prompt": "v1"}
+{"model": "claude-haiku-5-5", "doc": "최우식", "input_tokens": 4631, "output_tokens": 3591, "usd": 0.0022586, "seconds": 13.2, "prompt": "v1"}
+{"model": "claude-opus-5-6", "doc": "백상예술대상", "input_tokens": 2666, "output_tokens": 10, "usd": 0.010864, "seconds": 1.1, "prompt": "v1"}
+{"model": "claude-haiku-5-5", "doc": "백상예술대상", "input_tokens": 2616, "output_tokens": 173, "usd": 0.0003481, "seconds": 1.7, "prompt": "v1"}
+{"model": "qwen3.5:9b-mlx", "doc": "최우식", "input_tokens": 2259, "output_tokens": 6, "usd": 0.0, "seconds": 5.0, "prompt": "v1"}
+{"model": "qwen3.5:9b-mlx", "doc": "백상예술대상", "input_tokens": 1077, "output_tokens": 6, "usd": 0.0, "seconds": 0.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "변희봉", "input_tokens": 3829, "output_tokens": 850, "status": "ok", "usd": 0.0017858000000000001, "seconds": 9.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조승우", "input_tokens": 3307, "output_tokens": 1316, "status": "ok", "usd": 0.0022406000000000006, "seconds": 13.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "명량 (영화)", "input_tokens": 3561, "output_tokens": 1728, "status": "ok", "usd": 0.0027858, "seconds": 18.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김태희", "input_tokens": 3734, "output_tokens": 1964, "status": "ok", "usd": 0.0031035999999999998, "seconds": 20.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김태희", "input_tokens": 1323, "output_tokens": 13, "status": "ok", "usd": 0.00028020000000000003, "seconds": 1.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "살인의 추억", "input_tokens": 3689, "output_tokens": 2426, "status": "ok", "usd": 0.003649, "seconds": 23.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조승우", "input_tokens": 3488, "output_tokens": 1768, "status": "ok", "usd": 0.0028192, "seconds": 16.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "기생충 (영화)", "input_tokens": 3662, "output_tokens": 3128, "status": "ok", "usd": 0.004486, "seconds": 30.2, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "올드보이", "input_tokens": 3927, "output_tokens": 3772, "status": "ok", "usd": 0.005311799999999999, "seconds": 31.2, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "올드보이", "input_tokens": 1083, "output_tokens": 51, "status": "ok", "usd": 0.00027780000000000003, "seconds": 1.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "변희봉", "input_tokens": 1678, "output_tokens": 3457, "status": "ok", "usd": 0.004484, "seconds": 27.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "명량 (영화)", "input_tokens": 3255, "output_tokens": 2242, "status": "ok", "usd": 0.0033414, "seconds": 19.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "암살 (2015년 영화)", "input_tokens": 4123, "output_tokens": 1993, "status": "ok", "usd": 0.0032162, "seconds": 17.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "암살 (2015년 영화)", "input_tokens": 861, "output_tokens": 261, "status": "ok", "usd": 0.0004854, "seconds": 3.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "괴물 (2006년 영화)", "input_tokens": 3910, "output_tokens": 4286, "status": "ok", "usd": 0.005925199999999999, "seconds": 42.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "괴물 (2006년 영화)", "input_tokens": 1106, "output_tokens": 216, "status": "ok", "usd": 0.00048039999999999997, "seconds": 3.2, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "박찬욱", "input_tokens": 3927, "output_tokens": 5888, "status": "ok", "usd": 0.007851, "seconds": 47.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조승우", "input_tokens": 3705, "output_tokens": 1905, "status": "ok", "usd": 0.003027, "seconds": 17.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "살인의 추억", "input_tokens": 2226, "output_tokens": 2892, "status": "ok", "usd": 0.0039156, "seconds": 25.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "봉준호", "input_tokens": 3769, "output_tokens": 5762, "status": "ok", "usd": 0.0076682, "seconds": 51.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김혜자", "input_tokens": 3839, "output_tokens": 939, "status": "ok", "usd": 0.0018946, "seconds": 10.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김혜자", "input_tokens": 705, "output_tokens": 13, "status": "ok", "usd": 0.00015659999999999998, "seconds": 0.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조승우", "input_tokens": 3874, "output_tokens": 1557, "status": "ok", "usd": 0.0026431999999999996, "seconds": 15.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조승우", "input_tokens": 1466, "output_tokens": 329, "status": "ok", "usd": 0.000688, "seconds": 4.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "기생충 (영화)", "input_tokens": 3833, "output_tokens": 4161, "status": "ok", "usd": 0.0057598, "seconds": 37.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이정은 (1970년)", "input_tokens": 3771, "output_tokens": 4653, "status": "ok", "usd": 0.006337799999999999, "seconds": 37.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이정은 (1970년)", "input_tokens": 1307, "output_tokens": 13, "status": "ok", "usd": 0.00027700000000000007, "seconds": 0.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "기생충 (영화)", "input_tokens": 1232, "output_tokens": 200, "status": "ok", "usd": 0.00048639999999999995, "seconds": 3.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김정은 (배우)", "input_tokens": 3847, "output_tokens": 3141, "status": "ok", "usd": 0.0045386, "seconds": 26.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "KBS 연기대상", "input_tokens": 3521, "output_tokens": 47, "status": "ok", "usd": 0.0007606000000000001, "seconds": 1.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "봉준호", "input_tokens": 2478, "output_tokens": 1992, "status": "ok", "usd": 0.002886, "seconds": 21.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "설국열차", "input_tokens": 3966, "output_tokens": 4325, "status": "ok", "usd": 0.0059832, "seconds": 36.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김정은 (배우)", "input_tokens": 979, "output_tokens": 182, "status": "ok", "usd": 0.00041420000000000004, "seconds": 2.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "설국열차", "input_tokens": 751, "output_tokens": 13, "status": "ok", "usd": 0.00016580000000000002, "seconds": 0.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김지운 (영화 감독)", "input_tokens": 3764, "output_tokens": 6359, "status": "ok", "usd": 0.008383599999999998, "seconds": 51.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "박찬욱", "input_tokens": 1882, "output_tokens": 4876, "status": "ok", "usd": 0.0062276, "seconds": 42.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "플란다스의 개 (영화)", "input_tokens": 2926, "output_tokens": 1962, "status": "ok", "usd": 0.0029396000000000005, "seconds": 18.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이병헌", "input_tokens": 2949, "output_tokens": 2214, "status": "ok", "usd": 0.0032466, "seconds": 19.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "친절한 금자씨", "input_tokens": 3583, "output_tokens": 2801, "status": "ok", "usd": 0.0040777999999999995, "seconds": 26.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "송강호", "input_tokens": 3554, "output_tokens": 5765, "status": "ok", "usd": 0.0076288, "seconds": 51.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김지운 (영화 감독)", "input_tokens": 997, "output_tokens": 1242, "status": "ok", "usd": 0.0016898, "seconds": 11.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "공동경비구역 JSA", "input_tokens": 2556, "output_tokens": 1172, "status": "ok", "usd": 0.0019176, "seconds": 11.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "기주봉", "input_tokens": 4105, "output_tokens": 7799, "status": "ok", "usd": 0.0101798, "seconds": 57.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "마더 (2009년 영화)", "input_tokens": 3075, "output_tokens": 4848, "status": "ok", "usd": 0.006432599999999999, "seconds": 40.2, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "기주봉", "input_tokens": 1288, "output_tokens": 574, "status": "ok", "usd": 0.0009464, "seconds": 5.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "최우식", "input_tokens": 2588, "output_tokens": 2561, "status": "ok", "usd": 0.0035908, "seconds": 24.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "최민식", "input_tokens": 2888, "output_tokens": 5579, "status": "ok", "usd": 0.007272400000000001, "seconds": 44.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "배두나", "input_tokens": 2622, "output_tokens": 2090, "status": "ok", "usd": 0.0030324, "seconds": 17.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "악마를 보았다", "input_tokens": 2852, "output_tokens": 3656, "status": "ok", "usd": 0.0049575999999999995, "seconds": 29.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이무영 (영화 감독)", "input_tokens": 1995, "output_tokens": 909, "status": "ok", "usd": 0.0014898, "seconds": 9.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김병옥 (배우)", "input_tokens": 2856, "output_tokens": 3613, "status": "ok", "usd": 0.004906799999999999, "seconds": 27.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "유지태", "input_tokens": 2503, "output_tokens": 2942, "status": "ok", "usd": 0.004031, "seconds": 24.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이영애", "input_tokens": 1824, "output_tokens": 873, "status": "ok", "usd": 0.0014123999999999999, "seconds": 8.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조용한 가족", "input_tokens": 2154, "output_tokens": 1171, "status": "ok", "usd": 0.001836, "seconds": 11.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "밀정 (영화)", "input_tokens": 3571, "output_tokens": 7906, "status": "ok", "usd": 0.0102014, "seconds": 61.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "가장 따뜻한 색, 블루", "input_tokens": 1760, "output_tokens": 797, "status": "ok", "usd": 0.0013084000000000001, "seconds": 8.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "말아톤", "input_tokens": 2308, "output_tokens": 3159, "status": "ok", "usd": 0.0042524, "seconds": 25.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "강제규", "input_tokens": 2803, "output_tokens": 5714, "status": "ok", "usd": 0.0074174, "seconds": 51.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "옥자", "input_tokens": 2201, "output_tokens": 3000, "status": "ok", "usd": 0.0040402, "seconds": 26.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김뢰하", "input_tokens": 2176, "output_tokens": 2152, "status": "ok", "usd": 0.0030176000000000005, "seconds": 17.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "복수 삼부작", "input_tokens": 2265, "output_tokens": 3535, "status": "ok", "usd": 0.004695, "seconds": 31.3, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "복수는 나의 것 (2002년 영화)", "input_tokens": 1904, "output_tokens": 1912, "status": "ok", "usd": 0.0026752000000000004, "seconds": 18.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "이선균", "input_tokens": 1916, "output_tokens": 2454, "status": "ok", "usd": 0.003328, "seconds": 23.4, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "고수희", "input_tokens": 2050, "output_tokens": 1665, "status": "ok", "usd": 0.002408, "seconds": 13.8, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "변호인 (영화)", "input_tokens": 1527, "output_tokens": 554, "status": "ok", "usd": 0.0009702000000000001, "seconds": 5.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "틸다 스윈튼", "input_tokens": 1881, "output_tokens": 3191, "status": "ok", "usd": 0.0042054, "seconds": 26.1, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "윤제문", "input_tokens": 2071, "output_tokens": 3367, "status": "ok", "usd": 0.0044545999999999995, "seconds": 25.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "오달수", "input_tokens": 1530, "output_tokens": 285, "status": "ok", "usd": 0.000648, "seconds": 3.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "달콤한 인생 (2005년 영화)", "input_tokens": 1755, "output_tokens": 1637, "status": "ok", "usd": 0.0023153999999999996, "seconds": 14.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "백상예술대상", "input_tokens": 1357, "output_tokens": 51, "status": "ok", "usd": 0.0003326, "seconds": 1.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "류승범", "input_tokens": 1368, "output_tokens": 13, "status": "ok", "usd": 0.00028920000000000004, "seconds": 1.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "좋은 놈, 나쁜 놈, 이상한 놈", "input_tokens": 1758, "output_tokens": 1824, "status": "ok", "usd": 0.0025403999999999995, "seconds": 16.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "고아성", "input_tokens": 1741, "output_tokens": 1750, "status": "ok", "usd": 0.0024481999999999998, "seconds": 14.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조완기", "input_tokens": 1592, "output_tokens": 1127, "status": "ok", "usd": 0.0016708, "seconds": 9.5, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "박상연", "input_tokens": 1644, "output_tokens": 931, "status": "ok", "usd": 0.001446, "seconds": 9.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "조영욱 (음악 감독)", "input_tokens": 1855, "output_tokens": 2290, "status": "ok", "usd": 0.003119, "seconds": 21.0, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "넘버 3", "input_tokens": 1233, "output_tokens": 1569, "status": "ok", "usd": 0.0021294, "seconds": 13.9, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김문학 (배우)", "input_tokens": 1276, "output_tokens": 1792, "status": "ok", "usd": 0.0024056, "seconds": 14.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "내부자들", "input_tokens": 1680, "output_tokens": 2791, "status": "ok", "usd": 0.0036852, "seconds": 24.7, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "김진구 (배우)", "input_tokens": 1628, "output_tokens": 2317, "status": "ok", "usd": 0.003106, "seconds": 18.6, "prompt": "v1"}
+{"model": "gpt-5.6-luna", "doc": "권혁풍", "input_tokens": 1386, "output_tokens": 2672, "status": "ok", "usd": 0.0034836, "seconds": 22.9, "prompt": "v1"}

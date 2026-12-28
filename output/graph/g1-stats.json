@@ -1,0 +1,118 @@
+{
+ "graph": "g1",
+ "sha256": "88b913cdfd3abf06bb7503b737a0b3c212a6bc5785977dc07549f76eaf90eea1",
+ "triples_sha256": "f8617a98290feb1ad46f029d173efd6db89753021062b7a386d1bca13bdec4d3",
+ "g0_sha256": "47998441b29f0fa7c662abe0258b3b8695d28b534fb884e32ee63d03476ab893",
+ "derived_version": "1",
+ "nodes": {
+  "g0": 1381,
+  "g1": 1392,
+  "change": 11
+ },
+ "edges": {
+  "g0": 2436,
+  "g1": 13173,
+  "change": 10737
+ },
+ "node_types": {
+  "Award": {
+   "g0": 155,
+   "g1": 155,
+   "change": 0
+  },
+  "Company": {
+   "g0": 23,
+   "g1": 23,
+   "change": 0
+  },
+  "Genre": {
+   "g0": 53,
+   "g1": 53,
+   "change": 0
+  },
+  "Movie": {
+   "g0": 592,
+   "g1": 599,
+   "change": 7
+  },
+  "Person": {
+   "g0": 399,
+   "g1": 403,
+   "change": 4
+  },
+  "Setting": {
+   "g0": 70,
+   "g1": 70,
+   "change": 0
+  },
+  "Theme": {
+   "g0": 89,
+   "g1": 89,
+   "change": 0
+  }
+ },
+ "relations": {
+  "ACTED_IN": {
+   "g0": 1108,
+   "g1": 1108,
+   "change": 0
+  },
+  "CO_STARRED_WITH": {
+   "g0": 0,
+   "g1": 10280,
+   "change": 10280
+  },
+  "DIRECTED": {
+   "g0": 140,
+   "g1": 140,
+   "change": 0
+  },
+  "HAS_GENRE": {
+   "g0": 112,
+   "g1": 112,
+   "change": 0
+  },
+  "HAS_THEME": {
+   "g0": 110,
+   "g1": 110,
+   "change": 0
+  },
+  "PRODUCED_OR_DISTRIBUTED_BY": {
+   "g0": 26,
+   "g1": 26,
+   "change": 0
+  },
+  "SET_IN": {
+   "g0": 87,
+   "g1": 87,
+   "change": 0
+  },
+  "WON_AWARD": {
+   "g0": 853,
+   "g1": 853,
+   "change": 0
+  },
+  "WORKED_WITH": {
+   "g0": 0,
+   "g1": 402,
+   "change": 402
+  },
+  "WROTE": {
+   "g0": 0,
+   "g1": 55,
+   "change": 55
+  }
+ },
+ "origins": {
+  "derived": {
+   "g0": 0,
+   "g1": 10682,
+   "change": 10682
+  },
+  "extracted": {
+   "g0": 2436,
+   "g1": 2491,
+   "change": 55
+  }
+ }
+}

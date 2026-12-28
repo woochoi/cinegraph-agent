@@ -1,0 +1,240 @@
+[
+ {
+  "id": "C1",
+  "previous": {
+   "question": "기생충의 감독은?",
+   "confirmed_entities": [
+    "person:봉준호"
+   ],
+   "previous_movie_ids": [
+    "movie:기생충 (영화)"
+   ]
+  },
+  "question": "그 사람이 송강호와 함께 만든 영화는?",
+  "expect": "rewrite",
+  "must_keep": [
+   "봉준호",
+   "송강호"
+  ],
+  "answer_doc": "송강호",
+  "evidence": "봉준호 감독의 영화 《기생충》에 캐스팅 되어",
+  "other_evidence": [
+   [
+    "기생충 (영화)",
+    "《설국열차》에서 함께 작업한 배우 송강호"
+   ]
+  ]
+ },
+ {
+  "id": "C2",
+  "previous": {
+   "question": "봉준호와 송강호가 함께한 작품은?",
+   "confirmed_entities": [],
+   "previous_movie_ids": [
+    "movie:살인의 추억",
+    "movie:괴물 (2006년 영화)",
+    "movie:설국열차",
+    "movie:기생충 (영화)"
+   ]
+  },
+  "question": "그중 수상작은?",
+  "expect": "rewrite",
+  "must_keep": [
+   "살인의 추억",
+   "괴물",
+   "설국열차",
+   "기생충"
+  ]
+ },
+ {
+  "id": "C3",
+  "previous": {
+   "question": "설국열차의 각본을 쓴 사람은?",
+   "confirmed_entities": [
+    "person:봉준호",
+    "person:켈리 마스터슨"
+   ],
+   "previous_movie_ids": [
+    "movie:설국열차"
+   ]
+  },
+  "question": "그 사람이 쓴 다른 영화는?",
+  "expect": "clarify",
+  "must_keep": []
+ },
+ {
+  "id": "C4",
+  "previous": {
+   "question": null,
+   "confirmed_entities": [],
+   "previous_movie_ids": []
+  },
+  "question": "그 사람이 감독한 영화는?",
+  "expect": "clarify",
+  "must_keep": []
+ },
+ {
+  "id": "C5",
+  "previous": {
+   "question": "쉬리의 감독은?",
+   "confirmed_entities": [
+    "person:강제규"
+   ],
+   "previous_movie_ids": [
+    "movie:쉬리"
+   ]
+  },
+  "question": "그 감독이 졸업한 고등학교는?",
+  "expect": "rewrite",
+  "must_keep": [
+   "강제규",
+   "고등학교"
+  ],
+  "answer_doc": "강제규",
+  "evidence": "마산고등학교",
+  "other_evidence": []
+ },
+ {
+  "id": "C6",
+  "previous": {
+   "question": "옥자에서 루시 미란도를 연기한 배우는?",
+   "confirmed_entities": [
+    "person:틸다 스윈튼"
+   ],
+   "previous_movie_ids": [
+    "movie:옥자"
+   ]
+  },
+  "question": "그 배우가 다이애나 왕세자비와 함께 다닌 학교는?",
+  "expect": "rewrite",
+  "must_keep": [
+   "틸다 스윈튼",
+   "다이애나"
+  ],
+  "answer_doc": "틸다 스윈튼",
+  "evidence": "웨스트히스 여학교에 다닐 때는 다이애나 왕세자비와 동창",
+  "other_evidence": []
+ },
+ {
+  "id": "C7",
+  "previous": {
+   "question": "배형진의 이야기를 바탕으로 한 영화는?",
+   "confirmed_entities": [],
+   "previous_movie_ids": [
+    "movie:말아톤"
+   ]
+  },
+  "question": "그 영화에서 조승우가 맡은 역은?",
+  "expect": "rewrite",
+  "must_keep": [
+   "말아톤",
+   "조승우"
+  ],
+  "answer_doc": "말아톤",
+  "evidence": "조승우 : 윤초원 역",
+  "other_evidence": []
+ },
+ {
+  "id": "C8",
+  "previous": {
+   "question": "마르코 벨트라미가 음악을 맡은 영화는?",
+   "confirmed_entities": [],
+   "previous_movie_ids": [
+    "movie:설국열차"
+   ]
+  },
+  "question": "거기서 월퍼드를 연기한 배우는?",
+  "expect": "rewrite",
+  "must_keep": [
+   "설국열차",
+   "월퍼드"
+  ],
+  "answer_doc": "설국열차",
+  "evidence": "에드 해리스 - 월퍼드",
+  "other_evidence": []
+ },
+ {
+  "id": "C9",
+  "previous": {
+   "question": "칸 영화제에서 황금종려상을 받은 봉준호의 영화는?",
+   "confirmed_entities": [],
+   "previous_movie_ids": [
+    "movie:기생충 (영화)"
+   ]
+  },
+  "question": "그 영화의 본 촬영은 언제 시작했어?",
+  "expect": "rewrite",
+  "must_keep": [
+   "기생충",
+   "촬영"
+  ],
+  "answer_doc": "기생충 (영화)",
+  "evidence": "본 촬영은 2018년 5월 18일부터 시작되었고",
+  "other_evidence": []
+ },
+ {
+  "id": "C10",
+  "previous": {
+   "question": "휴머니스트의 감독은?",
+   "confirmed_entities": [
+    "person:이무영 (영화 감독)"
+   ],
+   "previous_movie_ids": [
+    "movie:휴머니스트"
+   ]
+  },
+  "question": "그가 2000년 이후 각본을 쓴 영화 중 박찬욱이 감독하지 않은 작품은?",
+  "expect": "rewrite",
+  "must_keep": [
+   "이무영",
+   "2000년",
+   "이후",
+   "박찬욱",
+   "않|아닌"
+  ],
+  "answer_doc": "이무영 (영화 감독)",
+  "evidence": "2005년 영화 《소년, 천국에 가다》",
+  "other_evidence": []
+ },
+ {
+  "id": "C11",
+  "previous": {
+   "question": "변호인의 주연 배우는?",
+   "confirmed_entities": [
+    "person:송강호"
+   ],
+   "previous_movie_ids": [
+    "movie:변호인 (영화)"
+   ]
+  },
+  "question": "그 배우와 세 편 이상 함께 작업한 감독은?",
+  "expect": "rewrite",
+  "must_keep": [
+   "송강호",
+   "세 편 이상"
+  ]
+ },
+ {
+  "id": "C12",
+  "previous": {
+   "question": "기생충의 감독은?",
+   "confirmed_entities": [
+    "person:봉준호"
+   ],
+   "previous_movie_ids": [
+    "movie:기생충 (영화)"
+   ]
+  },
+  "question": "《올드보이》의 감독은 누구인가?",
+  "expect": "rewrite",
+  "must_keep": [
+   "올드보이"
+  ],
+  "must_not": [
+   "봉준호"
+  ],
+  "answer_doc": "올드보이",
+  "evidence": "대한민국의 영화 감독인 박찬욱 감독의 2003년 작품",
+  "other_evidence": []
+ }
+]

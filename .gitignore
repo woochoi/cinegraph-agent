@@ -1,0 +1,10 @@
+.venv/
+.env
+.cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.tmp
+# 교안 PDF는 저작물이라 저장소에 올리지 않는다
+*.pdf
+_backup_*/

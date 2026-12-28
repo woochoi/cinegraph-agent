@@ -1,0 +1,85 @@
+{
+  "doc": "최우식",
+  "model": "qwen3.5:9b-mlx",
+  "prompt": "v1",
+  "seconds": 5.0,
+  "usd": 0.0,
+  "input_tokens": 2259,
+  "output_tokens": 6,
+  "rule": [
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "SBS 연기대상 남자 최우수연기상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "SBS 연기대상 남자 최우수연기상 수상자",
+      "origin": "rule",
+      "triple_id": "t:cd2e199bac5d7fba"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "들꽃영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "들꽃영화상 수상자",
+      "origin": "rule",
+      "triple_id": "t:ffc044badbc435ca"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "미국 배우 조합상 앙상블 캐스트상(영화)",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "미국 배우 조합상 앙상블 캐스트상(영화) 수상자",
+      "origin": "rule",
+      "triple_id": "t:ef082ff9697af6bf"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "부산영화평론가협회상 수상자",
+      "origin": "rule",
+      "triple_id": "t:c96ab7bad76eb631"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "청룡영화상 신인남우상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "청룡영화상 신인남우상 수상자",
+      "origin": "rule",
+      "triple_id": "t:617139d4873ab394"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "한국영화평론가협회상 수상자",
+      "origin": "rule",
+      "triple_id": "t:9ec22fb8455ac53f"
+    }
+  ],
+  "llm": [],
+  "rejected": []
+}

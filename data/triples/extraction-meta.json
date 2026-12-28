@@ -1,0 +1,644 @@
+{
+ "model": "gpt-5.6-luna",
+ "prompt_version": "v1",
+ "documents": 60,
+ "triples": 2491,
+ "rejected": 25,
+ "relations": {
+  "WON_AWARD": {
+   "rule": 266,
+   "llm": 587
+  },
+  "DIRECTED": {
+   "rule": 21,
+   "llm": 119
+  },
+  "HAS_THEME": {
+   "rule": 40,
+   "llm": 70
+  },
+  "SET_IN": {
+   "rule": 47,
+   "llm": 40
+  },
+  "WROTE": {
+   "llm": 55
+  },
+  "HAS_GENRE": {
+   "llm": 54,
+   "rule": 58
+  },
+  "ACTED_IN": {
+   "llm": 1108
+  },
+  "PRODUCED_OR_DISTRIBUTED_BY": {
+   "llm": 26
+  }
+ },
+ "input_tokens": 198929,
+ "output_tokens": 190944,
+ "usd": 0.268919,
+ "usd_total_project": 0.481072,
+ "per_document": [
+  {
+   "doc": "KBS 연기대상",
+   "input_tokens": 3521,
+   "output_tokens": 47,
+   "usd": 0.0007606000000000001,
+   "sha256": "26f077ebff3649ce3bbfd8ed8170bb513f8ad24d374f94eb4efbd13ef7c5005d",
+   "llm": 0,
+   "rule": 1,
+   "rejected": 0
+  },
+  {
+   "doc": "가장 따뜻한 색, 블루",
+   "input_tokens": 1760,
+   "output_tokens": 797,
+   "usd": 0.0013084000000000001,
+   "sha256": "14d79cadcb12b144dbb469c9b33ec8c6ef25afaf891b127ab32377e7b35d82e9",
+   "llm": 6,
+   "rule": 5,
+   "rejected": 0
+  },
+  {
+   "doc": "강제규",
+   "input_tokens": 2803,
+   "output_tokens": 5714,
+   "usd": 0.0074174,
+   "sha256": "eaa2c3da64bd49025bc75890f7e2e3e4c33efad7bfc9e1885adf74daa318eaee",
+   "llm": 59,
+   "rule": 9,
+   "rejected": 1
+  },
+  {
+   "doc": "고수희",
+   "input_tokens": 2050,
+   "output_tokens": 1665,
+   "usd": 0.002408,
+   "sha256": "98ee8f2f2ff9b647f8ee737878dd569039e50019d76574bed9dfb34efe7f494c",
+   "llm": 24,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "고아성",
+   "input_tokens": 1741,
+   "output_tokens": 1750,
+   "usd": 0.0024481999999999998,
+   "sha256": "d0093abc5e0401871ad91b349eb8a0ac04b875065b1474aa9bdd2493032139a4",
+   "llm": 23,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "공동경비구역 JSA",
+   "input_tokens": 2556,
+   "output_tokens": 1172,
+   "usd": 0.0019176,
+   "sha256": "f070c2f9bd849861150dfc2010f0e868c6cb96021b24289c1820e1557afb9929",
+   "llm": 11,
+   "rule": 10,
+   "rejected": 0
+  },
+  {
+   "doc": "괴물 (2006년 영화)",
+   "input_tokens": 5016,
+   "output_tokens": 4502,
+   "usd": 0.006405599999999999,
+   "sha256": "9d4c43da1c9cdf5fb6ec4cdc3a886274d4335f7c4293d4ede2d3137b524ccbf9",
+   "llm": 30,
+   "rule": 15,
+   "rejected": 0
+  },
+  {
+   "doc": "권혁풍",
+   "input_tokens": 1386,
+   "output_tokens": 2672,
+   "usd": 0.0034836,
+   "sha256": "4ee51b491af1117e5ade938f48925bb15b2ea56f457abfe2a940e8f46c021f25",
+   "llm": 39,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "기생충 (영화)",
+   "input_tokens": 8727,
+   "output_tokens": 7489,
+   "usd": 0.010732199999999999,
+   "sha256": "cb4ff6d3d8f970c66f2ba4257786bcc9e7fc0ee71447c0d7ae7e71c7e142cda5",
+   "llm": 51,
+   "rule": 23,
+   "rejected": 1
+  },
+  {
+   "doc": "기주봉",
+   "input_tokens": 5393,
+   "output_tokens": 8373,
+   "usd": 0.011126200000000001,
+   "sha256": "3b4e93eb867576eba8c3c687238746da646c1621b6cb37249caeeeb0f627ddc1",
+   "llm": 116,
+   "rule": 1,
+   "rejected": 0
+  },
+  {
+   "doc": "김뢰하",
+   "input_tokens": 2176,
+   "output_tokens": 2152,
+   "usd": 0.0030176000000000005,
+   "sha256": "8ffb1cf8a71bf8664a8772f0e66dc076057f2f3a5b3cc940ddcfff245d70f82e",
+   "llm": 32,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "김문학 (배우)",
+   "input_tokens": 1276,
+   "output_tokens": 1792,
+   "usd": 0.0024056,
+   "sha256": "e403a0d844b7a8ab397086c6b061cf8b349b6e37af976e07ea1c43f9faee6159",
+   "llm": 21,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "김병옥 (배우)",
+   "input_tokens": 2856,
+   "output_tokens": 3613,
+   "usd": 0.004906799999999999,
+   "sha256": "9b822dbdbc63162c306ec124c04424e493a04daf3d98e4e854ff2110232276f1",
+   "llm": 55,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "김정은 (배우)",
+   "input_tokens": 4826,
+   "output_tokens": 3323,
+   "usd": 0.0049528,
+   "sha256": "e15a4b5a31e758420dc0d5bb5c41ca378aeddb7719c5c9fc7201564e81fea543",
+   "llm": 28,
+   "rule": 9,
+   "rejected": 0
+  },
+  {
+   "doc": "김지운 (영화 감독)",
+   "input_tokens": 4761,
+   "output_tokens": 7601,
+   "usd": 0.0100734,
+   "sha256": "12c5ee53518a9877fb65eeb6205f53f702d9a8e70cc0c64630c7ea14d96eb4a0",
+   "llm": 88,
+   "rule": 6,
+   "rejected": 3
+  },
+  {
+   "doc": "김진구 (배우)",
+   "input_tokens": 1628,
+   "output_tokens": 2317,
+   "usd": 0.003106,
+   "sha256": "e2d7ae5770300d3a0158f01a2c018de6d6e90ae2fd750fbe81f47bd6fcba09b6",
+   "llm": 32,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "김태희",
+   "input_tokens": 5057,
+   "output_tokens": 1977,
+   "usd": 0.0033838,
+   "sha256": "2bd03438c3695856eddb935d2eb698f2c79c7e92c2c9b2d1b08cd10d46332671",
+   "llm": 10,
+   "rule": 7,
+   "rejected": 0
+  },
+  {
+   "doc": "김혜자",
+   "input_tokens": 4544,
+   "output_tokens": 952,
+   "usd": 0.0020512,
+   "sha256": "2b80fbff55d40b967e084b9b5fc474091fe7ec60bd71ed661cc1a017868bcd12",
+   "llm": 6,
+   "rule": 13,
+   "rejected": 0
+  },
+  {
+   "doc": "내부자들",
+   "input_tokens": 1680,
+   "output_tokens": 2791,
+   "usd": 0.0036852,
+   "sha256": "99e4b3529cbec0d132766f99f2f928bbffb3a42d2e398c03b917307e6da4bf7d",
+   "llm": 28,
+   "rule": 8,
+   "rejected": 0
+  },
+  {
+   "doc": "넘버 3",
+   "input_tokens": 1233,
+   "output_tokens": 1569,
+   "usd": 0.0021294,
+   "sha256": "14b7585e3efe0e3956bef3875b7c040a772fa1512c988ae9c76e343988d47c32",
+   "llm": 17,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "달콤한 인생 (2005년 영화)",
+   "input_tokens": 1755,
+   "output_tokens": 1637,
+   "usd": 0.0023153999999999996,
+   "sha256": "9ff4f2742e4144a07f91fb11dfe9247518302733fe622d31a9a05ee66d44d838",
+   "llm": 20,
+   "rule": 5,
+   "rejected": 0
+  },
+  {
+   "doc": "류승범",
+   "input_tokens": 1368,
+   "output_tokens": 13,
+   "usd": 0.00028920000000000004,
+   "sha256": "2dc723c51e9ee72f3a38688ecbe4e1f769bc95bdf5771af7e3fc038cfa579697",
+   "llm": 0,
+   "rule": 5,
+   "rejected": 0
+  },
+  {
+   "doc": "마더 (2009년 영화)",
+   "input_tokens": 3075,
+   "output_tokens": 4848,
+   "usd": 0.006432599999999999,
+   "sha256": "7deb4289616270a6cc8496bd866cb40a4ca19e3f73489047709ec3b82fb49b62",
+   "llm": 61,
+   "rule": 9,
+   "rejected": 0
+  },
+  {
+   "doc": "말아톤",
+   "input_tokens": 2308,
+   "output_tokens": 3159,
+   "usd": 0.0042524,
+   "sha256": "c85f5cbce7be4e663b8bb7384176445c40d08ec43d469ded7f7f7bd17a5691f8",
+   "llm": 54,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "명량 (영화)",
+   "input_tokens": 6816,
+   "output_tokens": 3970,
+   "usd": 0.0061272,
+   "sha256": "9f4299d177f64bd6684d5af5cf4f39d67a1d9b032ba3bdb841e1fc16242a54fe",
+   "llm": 35,
+   "rule": 11,
+   "rejected": 0
+  },
+  {
+   "doc": "밀정 (영화)",
+   "input_tokens": 3571,
+   "output_tokens": 7906,
+   "usd": 0.0102014,
+   "sha256": "8c0d60a051c2c99022a1c7f4bd4ee3fd631fc7dba04a7c0f6abe9a184f73aa3b",
+   "llm": 134,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "박상연",
+   "input_tokens": 1644,
+   "output_tokens": 931,
+   "usd": 0.001446,
+   "sha256": "cd62202e22d26cf7192f02061ce597b527187d701a4cbf4aa2f6b0a6f8689c9b",
+   "llm": 7,
+   "rule": 1,
+   "rejected": 0
+  },
+  {
+   "doc": "박찬욱",
+   "input_tokens": 5809,
+   "output_tokens": 10764,
+   "usd": 0.014078599999999998,
+   "sha256": "066ce64bbe851ece9ab55a07e7771570e173c2164312413384575ab39bd8aabc",
+   "llm": 130,
+   "rule": 12,
+   "rejected": 0
+  },
+  {
+   "doc": "배두나",
+   "input_tokens": 2622,
+   "output_tokens": 2090,
+   "usd": 0.0030324,
+   "sha256": "8f04bc041168e42a907e4aefc191e90fb4a128e7e51a94c00f13e67e0f8fbaf0",
+   "llm": 28,
+   "rule": 8,
+   "rejected": 0
+  },
+  {
+   "doc": "백상예술대상",
+   "input_tokens": 1357,
+   "output_tokens": 51,
+   "usd": 0.0003326,
+   "sha256": "af2e4baa7b0bb0ae8ab2fd116b585f94ccf9ff43ff33f0087c581f534aaeef54",
+   "llm": 0,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "변호인 (영화)",
+   "input_tokens": 1527,
+   "output_tokens": 554,
+   "usd": 0.0009702000000000001,
+   "sha256": "177a900ce0d01120329b776b2e92f443b945178ff94675649e1e8a7ddb485750",
+   "llm": 3,
+   "rule": 7,
+   "rejected": 0
+  },
+  {
+   "doc": "변희봉",
+   "input_tokens": 5507,
+   "output_tokens": 4307,
+   "usd": 0.006269799999999999,
+   "sha256": "6696d07c6a46923d1431036bc11291a5d2446a2603ea39d63c9f1048e4f61767",
+   "llm": 50,
+   "rule": 5,
+   "rejected": 3
+  },
+  {
+   "doc": "복수 삼부작",
+   "input_tokens": 2265,
+   "output_tokens": 3535,
+   "usd": 0.004695,
+   "sha256": "75080526f237f3e0ab51afde8a7cd2131ec268726005dd9aa126cfd7abb5552b",
+   "llm": 25,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "복수는 나의 것 (2002년 영화)",
+   "input_tokens": 1904,
+   "output_tokens": 1912,
+   "usd": 0.0026752000000000004,
+   "sha256": "8c0f6af7a1672f2ee4ded76dee37233dc45548c38824bde5fa64d4019cdd3e95",
+   "llm": 18,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "봉준호",
+   "input_tokens": 6247,
+   "output_tokens": 7754,
+   "usd": 0.0105542,
+   "sha256": "7cf880c64652b35d38807222f8baff615e910eb7750c9f32774b4cbee499e6bb",
+   "llm": 58,
+   "rule": 16,
+   "rejected": 0
+  },
+  {
+   "doc": "살인의 추억",
+   "input_tokens": 5915,
+   "output_tokens": 5318,
+   "usd": 0.0075645999999999994,
+   "sha256": "81dbd93057b03b0bd429c8a2cb2fdfa8ce0554b23c36f2501ac956800c281def",
+   "llm": 39,
+   "rule": 9,
+   "rejected": 0
+  },
+  {
+   "doc": "설국열차",
+   "input_tokens": 4717,
+   "output_tokens": 4338,
+   "usd": 0.006149,
+   "sha256": "73ac27b4f2b64b226b21480780353dafa7c476585d6a88d3e9db59b90c17e072",
+   "llm": 61,
+   "rule": 16,
+   "rejected": 0
+  },
+  {
+   "doc": "송강호",
+   "input_tokens": 3554,
+   "output_tokens": 5765,
+   "usd": 0.0076288,
+   "sha256": "32189cb4ed9ee5699cbf89394b6b16d699582ee724149729fab9c1484498e859",
+   "llm": 53,
+   "rule": 20,
+   "rejected": 2
+  },
+  {
+   "doc": "악마를 보았다",
+   "input_tokens": 2852,
+   "output_tokens": 3656,
+   "usd": 0.0049575999999999995,
+   "sha256": "208180fa2a0648ae0d0edd5a8747df11e50e42e2bd0103a0be311e521fd4698e",
+   "llm": 55,
+   "rule": 8,
+   "rejected": 0
+  },
+  {
+   "doc": "암살 (2015년 영화)",
+   "input_tokens": 4984,
+   "output_tokens": 2254,
+   "usd": 0.0037015999999999998,
+   "sha256": "158c71a101d2b311706f0a9d5f354a080536b7cf72c6bc4a6a3ab1c6ecf5b721",
+   "llm": 23,
+   "rule": 15,
+   "rejected": 0
+  },
+  {
+   "doc": "오달수",
+   "input_tokens": 1530,
+   "output_tokens": 285,
+   "usd": 0.000648,
+   "sha256": "f221a2a29ca6d9be964ca201d763cda89e6f7141f0e2a63fe50870e6826916e8",
+   "llm": 2,
+   "rule": 8,
+   "rejected": 0
+  },
+  {
+   "doc": "옥자",
+   "input_tokens": 2201,
+   "output_tokens": 3000,
+   "usd": 0.0040402,
+   "sha256": "0efbc20ae0ee680b8459fa1b31c20f900afade5286cac7cb778249585d641a1c",
+   "llm": 40,
+   "rule": 9,
+   "rejected": 0
+  },
+  {
+   "doc": "올드보이",
+   "input_tokens": 5010,
+   "output_tokens": 3823,
+   "usd": 0.005589599999999999,
+   "sha256": "93eb3894c7c76ef1cd387f7e95f70d5a68d137cbca0c8ef62f46c809a9cc1600",
+   "llm": 50,
+   "rule": 15,
+   "rejected": 0
+  },
+  {
+   "doc": "유지태",
+   "input_tokens": 2503,
+   "output_tokens": 2942,
+   "usd": 0.004031,
+   "sha256": "e8413d391a50569658c91e7a264fdaca174fb5952dade2009c59c6a7917d8998",
+   "llm": 39,
+   "rule": 5,
+   "rejected": 0
+  },
+  {
+   "doc": "윤제문",
+   "input_tokens": 2071,
+   "output_tokens": 3367,
+   "usd": 0.0044545999999999995,
+   "sha256": "7580a09717fc36bfd45b2b870522f71cfab5e0698b99c1b98bb73bf525e4be49",
+   "llm": 56,
+   "rule": 1,
+   "rejected": 1
+  },
+  {
+   "doc": "이무영 (영화 감독)",
+   "input_tokens": 1995,
+   "output_tokens": 909,
+   "usd": 0.0014898,
+   "sha256": "355c1b5320edee9783e9f38ffb63dc7b29c723e38ee6604a6a558f9049376b2f",
+   "llm": 10,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "이병헌",
+   "input_tokens": 2949,
+   "output_tokens": 2214,
+   "usd": 0.0032466,
+   "sha256": "e10d2aa587091c0fa2eeb824602172498615799f7a05a60f38d396f2b6016879",
+   "llm": 15,
+   "rule": 21,
+   "rejected": 0
+  },
+  {
+   "doc": "이선균",
+   "input_tokens": 1916,
+   "output_tokens": 2454,
+   "usd": 0.003328,
+   "sha256": "6929b7be39b9fa19c5721fa89a7d8dbd97dca4a53725bf6c988ed66074da4ec6",
+   "llm": 17,
+   "rule": 4,
+   "rejected": 0
+  },
+  {
+   "doc": "이영애",
+   "input_tokens": 1824,
+   "output_tokens": 873,
+   "usd": 0.0014123999999999999,
+   "sha256": "0939f1f0ea8b3b7b72389f905dae81d9d238f881cd74b3b91103aeb39d579092",
+   "llm": 8,
+   "rule": 11,
+   "rejected": 0
+  },
+  {
+   "doc": "이정은 (1970년)",
+   "input_tokens": 5078,
+   "output_tokens": 4666,
+   "usd": 0.0066148000000000005,
+   "sha256": "8a58adab3f49d600a3f42074fc77c32ef8e64555116722cde5699c27dbaaf5ae",
+   "llm": 55,
+   "rule": 8,
+   "rejected": 0
+  },
+  {
+   "doc": "조승우",
+   "input_tokens": 15840,
+   "output_tokens": 6875,
+   "usd": 0.011418,
+   "sha256": "798af9d5db6acb1418971d9404f02a4b3ce5c0fb3b07b8c9c4a1214f336a3fb1",
+   "llm": 35,
+   "rule": 9,
+   "rejected": 1
+  },
+  {
+   "doc": "조영욱 (음악 감독)",
+   "input_tokens": 1855,
+   "output_tokens": 2290,
+   "usd": 0.003119,
+   "sha256": "8746f9c81577d6c1a112b9717606e99cc53e63a68fd2448ee3abb35abdacee49",
+   "llm": 20,
+   "rule": 7,
+   "rejected": 0
+  },
+  {
+   "doc": "조완기",
+   "input_tokens": 1592,
+   "output_tokens": 1127,
+   "usd": 0.0016708,
+   "sha256": "5644df0283c739fc5a1354de4b67978f95de5fea663517a0869567f85f2127e4",
+   "llm": 16,
+   "rule": 0,
+   "rejected": 0
+  },
+  {
+   "doc": "조용한 가족",
+   "input_tokens": 2154,
+   "output_tokens": 1171,
+   "usd": 0.001836,
+   "sha256": "f05fbeeaecb473b9e604e073afc165be45201c74bca3339062cf68ec7420511c",
+   "llm": 10,
+   "rule": 3,
+   "rejected": 2
+  },
+  {
+   "doc": "좋은 놈, 나쁜 놈, 이상한 놈",
+   "input_tokens": 1758,
+   "output_tokens": 1824,
+   "usd": 0.0025403999999999995,
+   "sha256": "2d316786a74138ef2e720db7cfbc67885556a15f26d9e790653b0580c73a9ff7",
+   "llm": 16,
+   "rule": 10,
+   "rejected": 0
+  },
+  {
+   "doc": "최민식",
+   "input_tokens": 2888,
+   "output_tokens": 5579,
+   "usd": 0.007272400000000001,
+   "sha256": "c720a93d0d2ffacd7e77e05319f7fa80c3383c428740e13682c62881545481fa",
+   "llm": 53,
+   "rule": 14,
+   "rejected": 8
+  },
+  {
+   "doc": "최우식",
+   "input_tokens": 2588,
+   "output_tokens": 2561,
+   "usd": 0.0035908,
+   "sha256": "8375c82ff6223d16731598e5b49616067eac7dd7bd336849ed68e0fa8cb24663",
+   "llm": 16,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "친절한 금자씨",
+   "input_tokens": 3583,
+   "output_tokens": 2801,
+   "usd": 0.0040777999999999995,
+   "sha256": "d9ee4c469a33d515004dd29177e181a68fbc94f6c80709e6934292101694688a",
+   "llm": 28,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "틸다 스윈튼",
+   "input_tokens": 1881,
+   "output_tokens": 3191,
+   "usd": 0.0042054,
+   "sha256": "9a18aa449a6c7ab17b63572bb3b0045f9d3a881bc32fb7d9f5bd161afb7376f8",
+   "llm": 32,
+   "rule": 6,
+   "rejected": 0
+  },
+  {
+   "doc": "플란다스의 개 (영화)",
+   "input_tokens": 2926,
+   "output_tokens": 1962,
+   "usd": 0.0029396000000000005,
+   "sha256": "00316039f2b443554a51cce5b92dd5b64fe066d3991997f20c1833d1c33b9495",
+   "llm": 11,
+   "rule": 5,
+   "rejected": 3
+  }
+ ]
+}

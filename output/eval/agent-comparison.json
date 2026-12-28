@@ -1,0 +1,152 @@
+{
+ "conditions": {
+  "time": "2026-12-28T17:55:58+09:00",
+  "embed_model": "embeddinggemma",
+  "rerank_model": "BAAI/bge-reranker-v2-m3",
+  "chat_model": "qwen3:4b",
+  "chat_options": {
+   "temperature": 0,
+   "seed": 42,
+   "num_ctx": 12288
+  },
+  "data_sha256": {
+   "data/manifest.json": "bba7210a80d31d46",
+   "data/retrieval-checks.json": "8bcb8fe178801798",
+   "data/no-answer-checks.json": "52bcedcba6b289a1",
+   "output/graph/g0.json": "47998441b29f0fa7",
+   "output/graph/g1.json": "88b913cdfd3abf06"
+  }
+ },
+ "sets": {
+  "v5": {
+   "사실": [
+    1,
+    1
+   ],
+   "공통 작품": [
+    1,
+    1
+   ],
+   "수상 조건": [
+    0,
+    1
+   ],
+   "자료에 없음": [
+    1,
+    1
+   ],
+   "각본": [
+    0,
+    2
+   ],
+   "조건 결합": [
+    0,
+    2
+   ]
+  },
+  "v6": {
+   "사실": [
+    1,
+    1
+   ],
+   "공통 작품": [
+    1,
+    1
+   ],
+   "수상 조건": [
+    0,
+    1
+   ],
+   "자료에 없음": [
+    1,
+    1
+   ],
+   "각본": [
+    2,
+    2
+   ],
+   "조건 결합": [
+    2,
+    2
+   ]
+  }
+ },
+ "routing": {
+  "router-checks": {
+   "ok": 36,
+   "count": 36,
+   "model_calls": 1
+  },
+  "router-heldout": {
+   "ok": 31,
+   "count": 31,
+   "model_calls": 0
+  }
+ },
+ "answers": {
+  "답 없는 질문(V8)": {
+   "count": 11,
+   "ok": 11,
+   "complete": null,
+   "held": 11,
+   "retried": 6,
+   "recovered": 0,
+   "latency": {
+    "n": 11,
+    "median_ms": 2618,
+    "max_ms": 22108
+   },
+   "measured": "2026-12-28T17:41+09:00"
+  },
+  "답 있는 문서 질문(V8)": {
+   "count": 8,
+   "ok": 8,
+   "complete": null,
+   "held": 0,
+   "retried": 0,
+   "recovered": 0,
+   "latency": {
+    "n": 8,
+    "median_ms": 23068.0,
+    "max_ms": 48710
+   },
+   "measured": "2026-12-28T17:55+09:00"
+  },
+  "복합 질문(V9)": {
+   "count": 8,
+   "ok": 8,
+   "complete": 7,
+   "held": 0,
+   "retried": 0,
+   "recovered": 0,
+   "latency": {
+    "n": 8,
+    "median_ms": 62625.5,
+    "max_ms": 104388
+   },
+   "measured": "2026-12-28T17:50+09:00"
+  }
+ },
+ "paths": {
+  "pairs": 300,
+  "checked": 600,
+  "valid": 600,
+  "bad": []
+ },
+ "citations": {
+  "answers": 30,
+  "citations": 172,
+  "valid": 172,
+  "bad": [],
+  "answers_without_citation": []
+ },
+ "chat": {
+  "question": "봉준호와 송강호가 함께한 영화는?",
+  "cold_ms": 1774,
+  "warm": {
+   "n": 5,
+   "median_ms": 746.9,
+   "max_ms": 753.5
+  }
+ }
+}

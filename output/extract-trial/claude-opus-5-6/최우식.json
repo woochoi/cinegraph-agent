@@ -1,0 +1,288 @@
+{
+  "doc": "최우식",
+  "model": "claude-opus-5-6",
+  "prompt": "v1",
+  "seconds": 11.4,
+  "usd": 0.049584,
+  "input_tokens": 4681,
+  "output_tokens": 1543,
+  "rule": [
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "SBS 연기대상 남자 최우수연기상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "SBS 연기대상 남자 최우수연기상 수상자",
+      "origin": "rule",
+      "triple_id": "t:cd2e199bac5d7fba"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "들꽃영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "들꽃영화상 수상자",
+      "origin": "rule",
+      "triple_id": "t:ffc044badbc435ca"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "미국 배우 조합상 앙상블 캐스트상(영화)",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "미국 배우 조합상 앙상블 캐스트상(영화) 수상자",
+      "origin": "rule",
+      "triple_id": "t:ef082ff9697af6bf"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "부산영화평론가협회상 수상자",
+      "origin": "rule",
+      "triple_id": "t:c96ab7bad76eb631"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "청룡영화상 신인남우상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "청룡영화상 신인남우상 수상자",
+      "origin": "rule",
+      "triple_id": "t:617139d4873ab394"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "한국영화평론가협회상 수상자",
+      "origin": "rule",
+      "triple_id": "t:9ec22fb8455ac53f"
+    }
+  ],
+  "llm": [
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "거인",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "영재"
+      },
+      "source_doc": "최우식",
+      "evidence": "최우식은 2014년 독립 영화 《거인》으로 첫 주연을 맡았고, 무능한 부모를 떠나 스스로 고아가 된 영재 역할을 맡아",
+      "origin": "llm",
+      "triple_id": "t:6aaf0d9d27205b19"
+    },
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "부산행",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "최우식은 국내 최초 블록버스터 좀비 스릴러 영화 《부산행》(2016)과 액션 어드벤처 영화 《옥자》(2017)에 출연했다.",
+      "origin": "llm",
+      "triple_id": "t:4cd4a91ae77cee51"
+    },
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "옥자",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "액션 어드벤처 영화 《옥자》(2017)에 출연했다.",
+      "origin": "llm",
+      "triple_id": "t:a994ea1578983470"
+    },
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "마녀",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "귀공자"
+      },
+      "source_doc": "최우식",
+      "evidence": "2018년 최우식은 액션 영화 《마녀》에서 귀공자라는 신비한 암살자를 연기했다.",
+      "origin": "llm",
+      "triple_id": "t:ae61d220a2476115"
+    },
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "그대 이름은 장미",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "2019년 그는 코미디 영화 《그대 이름은 장미》에 출연하였다.",
+      "origin": "llm",
+      "triple_id": "t:395c674ea1419e54"
+    },
+    {
+      "h": "최우식",
+      "r": "ACTED_IN",
+      "t": "기생충 (영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "기우"
+      },
+      "source_doc": "최우식",
+      "evidence": "봉준호 감독의 블랙코미디 영화 《기생충》에서 기우 역할을 연기했고",
+      "origin": "llm",
+      "triple_id": "t:cab28c07cb3b33a5"
+    },
+    {
+      "h": "봉준호",
+      "r": "DIRECTED",
+      "t": "기생충 (영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "봉준호 감독의 블랙코미디 영화 《기생충》",
+      "origin": "llm",
+      "triple_id": "t:3800b26f9b28b0d4"
+    },
+    {
+      "h": "봉준호",
+      "r": "WROTE",
+      "t": "기생충 (영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "'기생충' 시나리오를 쓰면서 주인공 기우 역에 그를 마음에 두고 이야기를 완성했다고 밝히며",
+      "origin": "llm",
+      "triple_id": "t:38f6dadfa0c16e54"
+    },
+    {
+      "h": "봉준호",
+      "r": "DIRECTED",
+      "t": "옥자",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "봉준호는 2년 전 영화 《옥자》에서 최우식과 처음 작업한 뒤",
+      "origin": "llm",
+      "triple_id": "t:59313f335cc9f534"
+    },
+    {
+      "h": "부산행",
+      "r": "HAS_GENRE",
+      "t": "좀비 스릴러",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "국내 최초 블록버스터 좀비 스릴러 영화 《부산행》(2016)",
+      "origin": "llm",
+      "triple_id": "t:52ef25091bdd802c"
+    },
+    {
+      "h": "옥자",
+      "r": "HAS_GENRE",
+      "t": "액션 어드벤처",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "액션 어드벤처 영화 《옥자》(2017)",
+      "origin": "llm",
+      "triple_id": "t:da023110f850b9a3"
+    },
+    {
+      "h": "마녀",
+      "r": "HAS_GENRE",
+      "t": "액션",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "액션 영화 《마녀》",
+      "origin": "llm",
+      "triple_id": "t:0ff495fcd0819bf4"
+    },
+    {
+      "h": "그대 이름은 장미",
+      "r": "HAS_GENRE",
+      "t": "코미디",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "코미디 영화 《그대 이름은 장미》",
+      "origin": "llm",
+      "triple_id": "t:84bb2f5c99d3a7f3"
+    },
+    {
+      "h": "기생충 (영화)",
+      "r": "HAS_GENRE",
+      "t": "블랙코미디",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "최우식",
+      "evidence": "블랙코미디 영화 《기생충》",
+      "origin": "llm",
+      "triple_id": "t:4555d65274fdd4ff"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "청룡영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "신인상"
+      },
+      "source_doc": "최우식",
+      "evidence": "이 작품으로 그는 청룡영화상 신인상, 부산 국제 영화제 올해의 배우상을 비롯해",
+      "origin": "llm",
+      "triple_id": "t:20347c0e67a79cd9"
+    },
+    {
+      "h": "최우식",
+      "r": "WON_AWARD",
+      "t": "부산 국제 영화제",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "올해의 배우상"
+      },
+      "source_doc": "최우식",
+      "evidence": "부산 국제 영화제 올해의 배우상을 비롯해 다수의 영화제의 신인 연기상을 휩쓸었다.",
+      "origin": "llm",
+      "triple_id": "t:57e4391b0fb4c863"
+    }
+  ],
+  "rejected": []
+}

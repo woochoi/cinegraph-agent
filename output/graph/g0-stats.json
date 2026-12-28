@@ -1,0 +1,56 @@
+{
+ "graph": "g0",
+ "sha256": "47998441b29f0fa7c662abe0258b3b8695d28b534fb884e32ee63d03476ab893",
+ "triples_sha256": "f8617a98290feb1ad46f029d173efd6db89753021062b7a386d1bca13bdec4d3",
+ "nodes": 1381,
+ "edges": 2436,
+ "node_types": {
+  "Award": 155,
+  "Company": 23,
+  "Genre": 53,
+  "Movie": 592,
+  "Person": 399,
+  "Setting": 70,
+  "Theme": 89
+ },
+ "relations": {
+  "DIRECTED": {
+   "edges": 140,
+   "facts": 87
+  },
+  "ACTED_IN": {
+   "edges": 1108,
+   "facts": 1024
+  },
+  "WON_AWARD": {
+   "edges": 853,
+   "facts": 488
+  },
+  "HAS_GENRE": {
+   "edges": 112,
+   "facts": 100
+  },
+  "HAS_THEME": {
+   "edges": 110,
+   "facts": 100
+  },
+  "SET_IN": {
+   "edges": 87,
+   "facts": 79
+  },
+  "PRODUCED_OR_DISTRIBUTED_BY": {
+   "edges": 26,
+   "facts": 25
+  }
+ },
+ "excluded_wrote": 55,
+ "excluded_other": {},
+ "missing": [],
+ "reversed": 0,
+ "same_name_different_type": {
+  "KBS 연기대상": [
+   "Award",
+   "Person"
+  ]
+ }
+}

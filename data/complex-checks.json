@@ -1,0 +1,124 @@
+[
+ {
+  "id": "D1",
+  "question": "봉준호가 감독한 영화 중 빈부 격차를 다룬 것은?",
+  "tools": [
+   "graph_lookup",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "기생충",
+   "설국열차"
+  ],
+  "docs": [
+   "설국열차",
+   "봉준호"
+  ]
+ },
+ {
+  "id": "D2",
+  "question": "기생충과 설국열차는 계급 문제를 각각 어떻게 다루나?",
+  "tools": [
+   "hybrid_search",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "기생충",
+   "설국열차"
+  ],
+  "docs": [
+   "설국열차",
+   "기생충 (영화)"
+  ]
+ },
+ {
+  "id": "D3",
+  "question": "봉준호와 송강호가 함께한 영화 중 연쇄 살인 사건을 다룬 작품은?",
+  "tools": [
+   "common_movies",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "살인의 추억"
+  ],
+  "docs": [
+   "살인의 추억"
+  ]
+ },
+ {
+  "id": "D4",
+  "question": "봉준호와 송강호의 공동 작품 중 상을 받은 작품의 본 촬영은 언제 시작했나?",
+  "tools": [
+   "common_movies",
+   "awards",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "기생충",
+   "2018년"
+  ],
+  "docs": [
+   "기생충 (영화)"
+  ]
+ },
+ {
+  "id": "D5",
+  "question": "이무영이 각본을 쓴 영화 중 판문점 총격 사건을 다룬 작품은?",
+  "tools": [
+   "graph_lookup",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "공동경비구역 JSA"
+  ],
+  "docs": [
+   "공동경비구역 JSA"
+  ]
+ },
+ {
+  "id": "D6",
+  "question": "송강호와 이병헌이 함께 출연한 영화 중 만주를 배경으로 한 것은?",
+  "tools": [
+   "common_movies",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "좋은 놈, 나쁜 놈, 이상한 놈"
+  ],
+  "docs": [
+   "좋은 놈, 나쁜 놈, 이상한 놈"
+  ]
+ },
+ {
+  "id": "D7",
+  "question": "마더와 말아톤에서 어머니는 각각 어떤 인물인가?",
+  "tools": [
+   "hybrid_search",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "마더",
+   "말아톤"
+  ],
+  "docs": [
+   "마더 (2009년 영화)",
+   "말아톤"
+  ]
+ },
+ {
+  "id": "D8",
+  "question": "배두나와 이병헌은 어떤 경로로 이어지고, 배두나는 어떻게 배우가 되었나?",
+  "tools": [
+   "shortest_path",
+   "hybrid_search"
+  ],
+  "answer_contains": [
+   "배두나",
+   "이병헌",
+   "모델"
+  ],
+  "docs": [
+   "배두나"
+  ]
+ }
+]

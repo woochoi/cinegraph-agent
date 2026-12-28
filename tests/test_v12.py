@@ -1,0 +1,75 @@
+"""보고서가 사람이 쓴 글과 판정을 지키는지, 새 환경에서 점검이 막히지 않는지 본다."""
+import shutil
+from pathlib import Path
+
+import pytest
+
+from cinegraph import doctor
+from cinegraph.evaluation import report, verdicts
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+@pytest.fixture
+def copy(tmp_path):
+    for name in ("data", "docs", "output"):
+        shutil.copytree(ROOT / name, tmp_path / name, ignore=shutil.ignore_patterns("docs", "index", "human-verdicts.jsonl") if name == "data" else shutil.ignore_patterns("index", "human-verdicts.jsonl"))
+    for name in ("README.md", "app.py", "requirements.txt"):
+        shutil.copy(ROOT / name, tmp_path)
+    return tmp_path
+
+
+def states(checks):
+    return {c[1].split(" (")[0]: c[2] for c in checks}
+
+
+@pytest.mark.data
+def test_report_keeps_reflection_and_human_verdicts(copy):
+    first = report.write(copy, "graph TD;")
+    assert states(first)["답변을 직접 판정"] == states(first)["회고 작성"] == "미충족"
+    file = copy / "REPORT.md"
+    file.write_text(file.read_text(encoding="utf-8").replace(report.EMPTY, "직접 쓴 회고 | 두 번째"), encoding="utf-8")
+    for r in verdicts.read(copy / "output"):
+        verdicts.save(verdicts.key(r), "일부 맞음", "직접 읽음", copy / "output")
+    saved = (copy / "output/human-verdicts.jsonl").read_bytes()
+    second = report.write(copy, "graph TD;")
+    text = file.read_text(encoding="utf-8")
+    assert "직접 쓴 회고 | 두 번째" in text and "일부 맞음 → 일부 맞음" in text and "판정 대기" not in text
+    assert states(second)["답변을 직접 판정"] == states(second)["회고 작성"] == "충족"
+    assert (copy / "output/human-verdicts.jsonl").read_bytes() == saved
+    assert report.broken_links(text, copy) == []
+
+
+def test_broken_markers_stop_the_overwrite(tmp_path):
+    file = tmp_path / "REPORT.md"
+    file.write_text("사용자가 표시를 지우고 쓴 글", encoding="utf-8")
+    with pytest.raises(ValueError, match="회고 표시"):
+        report.reflection(file)
+
+
+@pytest.mark.data
+@pytest.mark.parametrize("name", ["README.md", "REPORT.md"])
+def test_links_point_to_real_files(name):
+    assert report.broken_links((ROOT / name).read_text(encoding="utf-8"), ROOT) == []
+
+
+def test_missing_key_or_reranker_does_not_fail_doctor(capsys):
+    absent = lambda: (False, "없음", "설치 방법")
+    assert doctor.run([("유료 API 키", absent), ("리랭커", absent)]) == 0
+    assert "[선택]" in capsys.readouterr().out
+    assert doctor.run([("원문", absent)]) == 1
+
+
+def test_reranker_is_found_without_its_readme(tmp_path, monkeypatch):
+    """모델을 쓰면서 받은 폴더에는 README 같은 파일이 없다. 필요한 파일만 있으면 설치된 것이다."""
+    from huggingface_hub import constants
+    from cinegraph.retrieval import reranker
+    monkeypatch.delenv("RERANK_MODEL", raising=False)
+    monkeypatch.setattr(constants, "HF_HUB_CACHE", str(tmp_path))
+    assert not doctor.check_reranker()[0]
+    folder = tmp_path / "models--BAAI--bge-reranker-v2-m3/snapshots" / reranker.DEFAULT_REVISION
+    folder.mkdir(parents=True)
+    (folder / "config.json").write_text("{}")
+    assert not doctor.check_reranker()[0]
+    (folder / "model.safetensors").write_text("")
+    assert doctor.check_reranker()[0]

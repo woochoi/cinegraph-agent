@@ -1,0 +1,976 @@
+{
+  "doc": "마더 (2009년 영화)",
+  "model": "claude-opus-5-6",
+  "prompt": "v1",
+  "seconds": 42.4,
+  "usd": 0.13334,
+  "input_tokens": 5155,
+  "output_tokens": 5636,
+  "rule": [
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_GENRE",
+      "t": "미스터리",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "대한민국의 미스터리 영화",
+      "origin": "rule",
+      "triple_id": "t:a1a103e1b0d7918c"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_GENRE",
+      "t": "범죄 드라마",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "대한민국의 범죄 드라마 영화",
+      "origin": "rule",
+      "triple_id": "t:317d19ebd81c1899"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_GENRE",
+      "t": "범죄 스릴러",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "대한민국의 범죄 스릴러 영화",
+      "origin": "rule",
+      "triple_id": "t:a6edc5a0bd602ec2"
+    },
+    {
+      "h": "봉준호",
+      "r": "DIRECTED",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "봉준호 감독 영화",
+      "origin": "rule",
+      "triple_id": "t:b24e0ebae235bc19"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "부산영화평론가협회상 수상작",
+      "origin": "rule",
+      "triple_id": "t:a959abe4bddbd5c8"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부일영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "부일영화상 수상작",
+      "origin": "rule",
+      "triple_id": "t:4d5bf079c7e41029"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "올해의 영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "올해의 영화상 수상작",
+      "origin": "rule",
+      "triple_id": "t:2b5d983757f437f7"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "청룡영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "청룡영화상 수상작",
+      "origin": "rule",
+      "triple_id": "t:28573bab79ad3abf"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "한국영화평론가협회상 수상작",
+      "origin": "rule",
+      "triple_id": "t:61d99ab2e0d0aafc"
+    }
+  ],
+  "llm": [
+    {
+      "h": "봉준호",
+      "r": "DIRECTED",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "봉준호가 감독, 박은교와 공동 각본을 쓰고",
+      "origin": "llm",
+      "triple_id": "t:3cb4f35a56d85243"
+    },
+    {
+      "h": "봉준호",
+      "r": "WROTE",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "봉준호가 감독, 박은교와 공동 각본을 쓰고",
+      "origin": "llm",
+      "triple_id": "t:504c6eb3e1925d21"
+    },
+    {
+      "h": "박은교",
+      "r": "WROTE",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "봉준호가 감독, 박은교와 공동 각본을 쓰고",
+      "origin": "llm",
+      "triple_id": "t:84ffe06143f4722b"
+    },
+    {
+      "h": "김혜자",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "엄마"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "엄마 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:668913a124cef277"
+    },
+    {
+      "h": "원빈",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "윤도준"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "윤도준 (원빈)",
+      "origin": "llm",
+      "triple_id": "t:e52019a7d3b4bfa3"
+    },
+    {
+      "h": "진구",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "진태"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "진태 (진구)",
+      "origin": "llm",
+      "triple_id": "t:a39fc8806a84f713"
+    },
+    {
+      "h": "문희라",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "문아정"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "문아정 (문희라)",
+      "origin": "llm",
+      "triple_id": "t:9eee3de60cb855d5"
+    },
+    {
+      "h": "윤제문",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "제문"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "윤제문 - 제문 역",
+      "origin": "llm",
+      "triple_id": "t:d816f27c57278ebe"
+    },
+    {
+      "h": "전미선",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "미선"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "전미선 - 미선 역",
+      "origin": "llm",
+      "triple_id": "t:4b421eafe2204aaa"
+    },
+    {
+      "h": "송새벽",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "세팍타크로 형사"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "송새벽 - 세팍타크로 형사 역",
+      "origin": "llm",
+      "triple_id": "t:33ba7156ceda4ad9"
+    },
+    {
+      "h": "이영석",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "고물상 노인"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "이영석 - 고물상 노인 역",
+      "origin": "llm",
+      "triple_id": "t:61f81bd2be5bbc29"
+    },
+    {
+      "h": "천우희",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "진태 여자친구, 미나"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "천우희 - 진태 여자친구, 미나 역",
+      "origin": "llm",
+      "triple_id": "t:efd0a8ea6ca2305d"
+    },
+    {
+      "h": "김병순",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "반장"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "김병순 - 반장 역",
+      "origin": "llm",
+      "triple_id": "t:34c6801147c36f49"
+    },
+    {
+      "h": "여무영",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "공석호 변호사"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "여무영 - 공석호 변호사 역",
+      "origin": "llm",
+      "triple_id": "t:261547174917a11f"
+    },
+    {
+      "h": "정영기",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "남고생 깡마"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "정영기 - 남고생 깡마 역",
+      "origin": "llm",
+      "triple_id": "t:8592ef4388555214"
+    },
+    {
+      "h": "고규필",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "남고생 뚱뚱"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "고규필 - 남고생 뚱뚱 역",
+      "origin": "llm",
+      "triple_id": "t:62494e152b47aa7a"
+    },
+    {
+      "h": "이미도",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "여고생 흉터"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "이미도 - 여고생 흉터 역",
+      "origin": "llm",
+      "triple_id": "t:3a81563b30e03261"
+    },
+    {
+      "h": "김진구",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "아정 할머니"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "김진구 - 아정 할머니 역",
+      "origin": "llm",
+      "triple_id": "t:a27fe9dc5a1e7eb0"
+    },
+    {
+      "h": "임형국",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "현장검증 기자"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "임형국 - 현장검증 기자 역",
+      "origin": "llm",
+      "triple_id": "t:417c6b8cf8a03bb7"
+    },
+    {
+      "h": "이정은",
+      "r": "ACTED_IN",
+      "t": "마더 (2009년 영화)",
+      "head_type": "Person",
+      "tail_type": "Movie",
+      "props": {
+        "character": "화장터 안경 쓴 아정 친척"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "이정은 - 화장터 안경 쓴 아정 친척 역",
+      "origin": "llm",
+      "triple_id": "t:584604cbaaf3daf8"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_GENRE",
+      "t": "스릴러",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "대한민국의 스릴러 드라마 영화이다",
+      "origin": "llm",
+      "triple_id": "t:472f569159a514c0"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_GENRE",
+      "t": "드라마",
+      "head_type": "Movie",
+      "tail_type": "Genre",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "대한민국의 스릴러 드라마 영화이다",
+      "origin": "llm",
+      "triple_id": "t:e4bd726a5054545b"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_THEME",
+      "t": "아들을 구하려는 엄마",
+      "head_type": "Movie",
+      "tail_type": "Theme",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "아들을 구하기 위해 백방으로 뛰는 엄마",
+      "origin": "llm",
+      "triple_id": "t:d662f8e9b9394b48"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "HAS_THEME",
+      "t": "살인 누명",
+      "head_type": "Movie",
+      "tail_type": "Theme",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "한 소녀가 살해 당하고 어처구니없이 도준이 범인으로 몰린다",
+      "origin": "llm",
+      "triple_id": "t:0a4cd08f953e5e53"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "SET_IN",
+      "t": "읍내",
+      "head_type": "Movie",
+      "tail_type": "Setting",
+      "props": {},
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "읍내 약재상에서 일하며 아들과 단 둘이 사는 엄마",
+      "origin": "llm",
+      "triple_id": "t:a065db91ecdf819b"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "캔자스시티비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 캔자스시티비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:068497c6971e43ac"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "센트럴오하이오비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 센트럴오하이오비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:f17b463aed2fd155"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "온라인영화비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 외국어영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 온라인영화비평가협회 최우수 외국어영화상",
+      "origin": "llm",
+      "triple_id": "t:0e91996fbf7ce2b5"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "여성영화비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 여성영화비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:9958ed086dc163e6"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "남동부영화비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 남동부영화비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:d89ed2ccfe426168"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "샌프란시스코영화비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "year": "2011",
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 샌프란시스코영화비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:57c578fb99522c91"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "보스톤영화비평가협회",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "year": "2011",
+        "award_category": "최우수 외국영화상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 보스톤영화비평가협회 최우수 외국영화상",
+      "origin": "llm",
+      "triple_id": "t:c736ec2da22d993c"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "LA영화비평가협회",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 LA영화비평가협회 여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:754089be9ce109a3"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "마르델플라타 영화제",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "시그니스상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "제24회 마르델플라타 영화제 시그니스상",
+      "origin": "llm",
+      "triple_id": "t:948efb7c9a26b69a"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "산타바바라영화제",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "이스트 미츠 웨스트 시네마상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "미국 산타바바라영화제 이스트 미츠 웨스트 시네마상",
+      "origin": "llm",
+      "triple_id": "t:c4f13d526b365d4b"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "뮌헨 국제영화제",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "Arri-Zeiss 상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "제28회 뮌헨 국제영화제 Arri-Zeiss 상",
+      "origin": "llm",
+      "triple_id": "t:62b00caa66894ae1"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "닛칸스포츠영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "외국작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "일본 닛칸스포츠영화상 외국작품상",
+      "origin": "llm",
+      "triple_id": "t:ac73a0dd84a706d3"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "금계백화영화제",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "외국영화부문 최우수 여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "중국 금계백화영화제 외국영화부문 최우수 여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:4f62a3ffe21edf99"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "두바이국제영화제",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "아시아-아프리카 장편극 영화부문 각본상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "제6회 두바이국제영화제 아시아-아프리카 장편극 영화부문 각본상",
+      "origin": "llm",
+      "triple_id": "t:91d4e4b2d09fbd9c"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "아시아태평양스크린어워즈",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "제3회 아시아태평양스크린어워즈 여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:7510cfcbd40fbbdd"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "아시안 필름 어워드",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수 작품상",
+      "origin": "llm",
+      "triple_id": "t:b494d6712a0f2a62"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "아시안 필름 어워드",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 각본상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수 각본상",
+      "origin": "llm",
+      "triple_id": "t:be3e5b7071051206"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "아시안 필름 어워드",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:0d2ecb137cf55837"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "청룡영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수 작품상",
+      "origin": "llm",
+      "triple_id": "t:b50e0692218756ba"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "청룡영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "조명상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "조명상",
+      "origin": "llm",
+      "triple_id": "t:467066c941f22a87"
+    },
+    {
+      "h": "진구",
+      "r": "WON_AWARD",
+      "t": "청룡영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "남우조연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "남우조연상 (진구)",
+      "origin": "llm",
+      "triple_id": "t:4f6ced35d0b3092e"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부일영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수작품상",
+      "origin": "llm",
+      "triple_id": "t:883993c8434600c0"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부일영화상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "촬영상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "촬영상",
+      "origin": "llm",
+      "triple_id": "t:2a9ea1b6e71ef86d"
+    },
+    {
+      "h": "이병우",
+      "r": "WON_AWARD",
+      "t": "부일영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "음악상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "음악상 (이병우)",
+      "origin": "llm",
+      "triple_id": "t:149c1a744e2e151b"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "부일영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:a3785ab59a318576"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수작품상",
+      "origin": "llm",
+      "triple_id": "t:8235485515dfce5b"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "촬영상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "촬영상",
+      "origin": "llm",
+      "triple_id": "t:c5975a76acce155f"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "부산영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:739fcf08f5670755"
+    },
+    {
+      "h": "진구",
+      "r": "WON_AWARD",
+      "t": "대종상영화제",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "남우조연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "남우조연상 (진구)",
+      "origin": "llm",
+      "triple_id": "t:02d7f6364e78c544"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수작품상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "최우수작품상",
+      "origin": "llm",
+      "triple_id": "t:cfcebe1d78f57f72"
+    },
+    {
+      "h": "마더 (2009년 영화)",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Movie",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "각본상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "각본상",
+      "origin": "llm",
+      "triple_id": "t:5476246143653e18"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "한국영화평론가협회상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:6c6982df70a688f3"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "한국여성영화인축제",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "올해의 여성영화인 연기상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "한국여성영화인축제 올해의 여성영화인 연기상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:62bdce3c797f616e"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "맥스무비 최고의 영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최고의 여자배우상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "맥스무비 최고의 영화상 최고의 여자배우상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:4aff9410b73b3437"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "디렉터스컷어워드",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "올해의 여자연기자상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "디렉터스컷어워드 올해의 여자연기자상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:3af4c8007d19b512"
+    },
+    {
+      "h": "김혜자",
+      "r": "WON_AWARD",
+      "t": "올해의 영화상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "여우주연상"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "영화전문기자 선정 '올해의 영화상' 여우주연상 (김혜자)",
+      "origin": "llm",
+      "triple_id": "t:6d16358a7ea83711"
+    },
+    {
+      "h": "이병우",
+      "r": "WON_AWARD",
+      "t": "한국대중음악상",
+      "head_type": "Person",
+      "tail_type": "Award",
+      "props": {
+        "award_category": "최우수 영화 음악(OST)부분"
+      },
+      "source_doc": "마더 (2009년 영화)",
+      "evidence": "제7회 한국대중음악상 시상식 최우수 영화 음악(OST)부분 (이병우)",
+      "origin": "llm",
+      "triple_id": "t:35a479826a904935"
+    }
+  ],
+  "rejected": []
+}

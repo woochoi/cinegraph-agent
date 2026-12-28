@@ -1,0 +1,342 @@
+{
+ "reviewer": "Claude",
+ "date": "2026-12-28",
+ "sample": {
+  "t:61a8d4cecce8808b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:5bed47b5f00f6292": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:8467a726e095eec2": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a7b25da9b5bedb90": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:23bd2deea9ea95c4": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:ab19a49ced9f3b8f": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:76d093b45d55754c": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:7fd38e7b8f997161": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:73c7935bf1301dba": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:6412cd7b1aae3ab9": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:c314d079064f074b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:b36b05f40ff55fcf": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:f41e68acb78a6c7b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:30dbe6516a945dad": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:e7dc10ba71ec0cf5": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:ed2d59631cac54c0": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:e64ffff186615c6b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:c5d3f5a53bbe0da2": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:45a72489d37f383e": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:47ce5d4825b5a624": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:7ee16ad79450c0a3": {
+   "verdict": "애매",
+   "note": "문서의 영화 목록에 제목과 제작사만 있고 맡은 역할은 없다. 머리말의 직업(영화 각본가)으로 짐작한 관계다."
+  },
+  "t:6e359afa9f540c3f": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a4b4ca215331a7db": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:b93d4ea740613bd1": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:1a3fefb01293b8ca": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:c3ffbb8a6cfdb8d7": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:94c2703c0ec1a5a6": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a25110b9437f891d": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:924cc1ac731baf1f": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:fefa98bf9788dc51": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:7e4df1ebf9311ccb": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:6c5c06623b2fed63": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:aaa2ea3361df2613": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d14d0905dc9709ad": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:158a53f7f758f09f": {
+   "verdict": "애매",
+   "note": "원문은 범죄 장르를 코미디와 섞었다는 평이다. 장르로 단정하기 어렵다."
+  },
+  "t:d39c3d98b935758a": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a81710fa604fb04f": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a85dccac59880fd9": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a2087b7533af41ac": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:ff6157444bed0ca7": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a90591635be12f2f": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:95ba11a05ad20c03": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:f1b8198c046c1f89": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:27e0b384780990c8": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:dc72ba12a407d2a1": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:ebdfe5b89d606b7a": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d6d417d5c283f4b6": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:4c97bf170c110118": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:c17fa2a6a5cc12c5": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:1b9b59b4db2ec489": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:c029b6b7f21b1afa": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:bcf5c03b8d92ccfd": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:e44e84364554f997": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:11f0a35fdaa1bb20": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d9f56295b85dcc2d": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:e114d3e5ff71b96a": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d74e0c8e45f7aeef": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:fee84b86da69c9fa": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:20ad2a589f356de9": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:10642e9febece65b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:aeb40fc45d2bbb30": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a3fc4540c81139eb": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:ddde72bd06bfba7c": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:2a9ea1b6e71ef86d": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d2446eeaf6a3ec8a": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:d5e99618aa9555f1": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:cfd7c5ae376c24bb": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:afcfda471f8551b0": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:42c8b678868bf86d": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:449a8b5c7841d08c": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:921eee0eede07796": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:8c36da6157af3813": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a774dc42cc6f602b": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:afb31a8247d9be2c": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:41c22c09799bac66": {
+   "verdict": "애매",
+   "note": "원문은 독일어권 권리를 사전 구매했다고만 적었다."
+  },
+  "t:d7ae3bb5a8f4f123": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:a3402449deca6c12": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:e8cb7a4bbaff7123": {
+   "verdict": "애매",
+   "note": "원문은 '제공'으로 적었다. 제작이나 배급이 아니라 투자일 수 있다."
+  },
+  "t:e167f36e83185d53": {
+   "verdict": "맞음",
+   "note": ""
+  },
+  "t:fa6101e11d780af1": {
+   "verdict": "맞음",
+   "note": ""
+  }
+ },
+ "missing": {
+  "ACTED_IN|가장 따뜻한 색, 블루": "원문 한계: 출연 절이 비어 있고 본문에도 배우 이름이 없다",
+  "WROTE|괴물 (2006년 영화)": "원문 한계: 강풀은 제작되지 않은 속편의 각본가다. 이 영화의 각본가 이름은 없다",
+  "WROTE|넘버 3": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|말아톤": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|명량 (영화)": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|변호인 (영화)": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|살인의 추억": "원문 한계: 각본상 수상만 적혀 있고 각본가 이름은 없다",
+  "WROTE|암살 (2015년 영화)": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|올드보이": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|친절한 금자씨": "원문 한계: 문서에 각본가 이름이 없다",
+  "WROTE|플란다스의 개 (영화)": "원문 한계: 문서에 각본가 이름이 없다"
+ },
+ "known_missing": [
+  "조용한 가족 → WON_AWARD → 한국영화평론가협회상 미술상. 김지운 문서에 있으나 모델이 뽑지 않았다. Q3의 기대값에는 원문대로 넣었다."
+ ]
+}

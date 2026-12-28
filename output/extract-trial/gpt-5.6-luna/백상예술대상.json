@@ -1,0 +1,12 @@
+{
+  "doc": "백상예술대상",
+  "model": "gpt-5.6-luna",
+  "prompt": "v1",
+  "seconds": 2.1,
+  "usd": 0.00033020000000000006,
+  "input_tokens": 1357,
+  "output_tokens": 49,
+  "rule": [],
+  "llm": [],
+  "rejected": []
+}

@@ -1,0 +1,288 @@
+{
+ "version": "v3",
+ "fingerprint": {
+  "version": "v3",
+  "model": "embeddinggemma",
+  "docs_sha256": "5a8afce940d3da5dfbdadf4a0411281113e172baf674d9184833563d720f0231",
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "separators": [
+   "\n\n",
+   "\n",
+   ". ",
+   " ",
+   ""
+  ],
+  "document_prefix": "title: 제목 | text: ",
+  "heading": "제목 (연도) > 절",
+  "aliases_sha256": "de5dcde5f2bb575049c1ca71dfcc9ffbef0f1497c4950a06469e49b2367d7e45",
+  "tokenizer": "kiwi 0.26.0",
+  "tags": [
+   "NNG",
+   "NNP",
+   "SL",
+   "SN",
+   "SH",
+   "XR",
+   "VV",
+   "VA"
+  ]
+ },
+ "k": 5,
+ "summary": {
+  "기존": {
+   "count": 12,
+   "doc_hits": 12,
+   "evidence_hits": 12,
+   "evidence_mrr": 0.7431
+  },
+  "추가": {
+   "count": 12,
+   "doc_hits": 12,
+   "evidence_hits": 12,
+   "evidence_mrr": 0.7778
+  },
+  "전체": {
+   "count": 24,
+   "doc_hits": 24,
+   "evidence_hits": 24,
+   "evidence_mrr": 0.7604
+  }
+ },
+ "excluded": [
+  {
+   "id": "R13",
+   "reason": "수집한 문서에 답이 없음을 확인했다"
+  },
+  {
+   "id": "R14",
+   "reason": "수집한 문서에 답이 없음을 확인했다"
+  },
+  {
+   "id": "R15",
+   "reason": "수집한 문서에 답이 없음을 확인했다"
+  },
+  {
+   "id": "R16",
+   "reason": "원문이 두 영화를 묶어 '후보에 오르거나 수상'이라고 적어 반칙왕의 수상 여부를 알 수 없다. 점수에서 뺀다."
+  }
+ ],
+ "questions": [
+  {
+   "id": "R01",
+   "question": "《설국열차》의 음악을 맡은 작곡가는 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 3,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R02",
+   "question": "영화 《변호인》이 배경으로 삼은 실제 사건은 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R03",
+   "question": "영화 《내부자들》의 원작 웹툰을 그린 작가는 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R04",
+   "question": "《말아톤》 주인공의 실제 모델은 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R05",
+   "question": "《살인의 추억》의 원작 희곡은 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R06",
+   "question": "송강호가 1991년부터 단원으로 활동한 극단은 어디인가?",
+   "doc_rank": 1,
+   "evidence_rank": 2,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R07",
+   "question": "《조용한 가족》을 일본에서 리메이크한 작품의 제목은 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R08",
+   "question": "《가장 따뜻한 색, 블루》의 원작 그래픽 노블을 쓴 사람은 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R09",
+   "question": "새로 닥친 빙하기에 열차 안의 빈부격차를 다룬 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 2,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R10",
+   "question": "유전자를 조작해 만든 돼지와 산골 소녀의 우정을 그린 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R11",
+   "question": "판문점 경계초소 총격 사건의 진실을 중립국 장교가 수사하는 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 4,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R12",
+   "question": "1939년 만주에서 보물 지도를 두고 쫓고 쫓기는 서부극은 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 3,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "기존"
+  },
+  {
+   "id": "R17",
+   "question": "이무영이 각본을 쓴 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 2,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R18",
+   "question": "영화 《기생충》의 본 촬영은 언제 시작했는가?",
+   "doc_rank": 1,
+   "evidence_rank": 3,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R19",
+   "question": "강제규가 졸업한 고등학교는 어디인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R20",
+   "question": "영화 《암살》의 경성 거리 장면은 어디에서 촬영했는가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R21",
+   "question": "틸다 스윈튼이 다이애나 왕세자비와 함께 다닌 학교는 어디인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R22",
+   "question": "《말아톤》에서 조승우가 맡은 역은 무엇인가?",
+   "doc_rank": 2,
+   "evidence_rank": 4,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R23",
+   "question": "《살인의 추억》의 영화음악을 맡은 일본 음악가는 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R24",
+   "question": "《설국열차》에서 월퍼드를 연기한 배우는 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R25",
+   "question": "《악마를 보았다》에서 장경철을 연기한 배우는 누구인가?",
+   "doc_rank": 1,
+   "evidence_rank": 4,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R26",
+   "question": "배두나가 유태희 역으로 나온 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R27",
+   "question": "금자가 감옥에서 나온 뒤 일한 빵집의 이름은 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  },
+  {
+   "id": "R28",
+   "question": "변희봉이 연기를 그만두고 고향에 가려던 때 봉준호가 출연을 부탁한 영화는 무엇인가?",
+   "doc_rank": 1,
+   "evidence_rank": 1,
+   "doc_hit": true,
+   "evidence_hit": true,
+   "set": "추가"
+  }
+ ]
+}

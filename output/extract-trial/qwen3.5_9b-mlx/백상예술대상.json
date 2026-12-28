@@ -1,0 +1,12 @@
+{
+  "doc": "백상예술대상",
+  "model": "qwen3.5:9b-mlx",
+  "prompt": "v1",
+  "seconds": 0.9,
+  "usd": 0.0,
+  "input_tokens": 1077,
+  "output_tokens": 6,
+  "rule": [],
+  "llm": [],
+  "rejected": []
+}

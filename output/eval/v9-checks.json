@@ -1,0 +1,100 @@
+[
+ {
+  "id": "Q1",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 1184
+ },
+ {
+  "id": "Q2",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 1289
+ },
+ {
+  "id": "Q3",
+  "status": "ok",
+  "ok": false,
+  "missing": [
+   "movie:조용한 가족"
+  ],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 3824
+ },
+ {
+  "id": "Q4",
+  "status": "empty",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 3
+ },
+ {
+  "id": "Q5",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 615
+ },
+ {
+  "id": "Q6",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 3086
+ },
+ {
+  "id": "Q7",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 1823
+ },
+ {
+  "id": "Q8",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 1513
+ }
+]

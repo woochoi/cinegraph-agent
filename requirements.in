@@ -1,0 +1,15 @@
+numpy
+ollama
+langchain-text-splitters
+networkx
+pyvis
+streamlit
+langgraph
+pydantic
+python-dotenv
+pytest
+anthropic
+openai
+kiwipiepy
+rank-bm25
+sentence-transformers

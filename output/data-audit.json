@@ -1,0 +1,1455 @@
+{
+ "documents": {
+  "total": 60,
+  "movie": 23,
+  "other": 37,
+  "without_model_triples": [
+   "KBS 연기대상",
+   "류승범",
+   "백상예술대상"
+  ]
+ },
+ "triples": {
+  "rows": 2491,
+  "unique_facts": 1956,
+  "rejected": 25,
+  "rejected_reasons": {
+   "각색만 적혀 있어 각본으로 보지 않음": 4,
+   "허용하지 않는 노드 유형": 2,
+   "원문에 없는 근거": 18,
+   "원문에 없는 이름": 1
+  },
+  "relations": {
+   "DIRECTED": {
+    "llm": 119,
+    "rule": 21,
+    "unique": 87
+   },
+   "ACTED_IN": {
+    "llm": 1108,
+    "rule": 0,
+    "unique": 1024
+   },
+   "WROTE": {
+    "llm": 55,
+    "rule": 0,
+    "unique": 53
+   },
+   "HAS_GENRE": {
+    "llm": 54,
+    "rule": 58,
+    "unique": 100
+   },
+   "HAS_THEME": {
+    "llm": 70,
+    "rule": 40,
+    "unique": 100
+   },
+   "SET_IN": {
+    "llm": 40,
+    "rule": 47,
+    "unique": 79
+   },
+   "WON_AWARD": {
+    "llm": 587,
+    "rule": 266,
+    "unique": 488
+   },
+   "PRODUCED_OR_DISTRIBUTED_BY": {
+    "llm": 26,
+    "rule": 0,
+    "unique": 25
+   }
+  },
+  "nodes": {
+   "Movie": 599,
+   "Person": 403,
+   "Theme": 89,
+   "Award": 155,
+   "Setting": 70,
+   "Genre": 53,
+   "Company": 23
+  }
+ },
+ "missing_props": {
+  "ACTED_IN 배역 없음": 130,
+  "WON_AWARD 부문 없음": 169,
+  "WON_AWARD 연도 없음": 414
+ },
+ "problems": [],
+ "sample_scores": {
+  "DIRECTED": {
+   "맞음": 10
+  },
+  "ACTED_IN": {
+   "맞음": 10
+  },
+  "WROTE": {
+   "애매": 1,
+   "맞음": 9
+  },
+  "HAS_GENRE": {
+   "맞음": 9,
+   "애매": 1
+  },
+  "HAS_THEME": {
+   "맞음": 10
+  },
+  "SET_IN": {
+   "맞음": 10
+  },
+  "WON_AWARD": {
+   "맞음": 10
+  },
+  "PRODUCED_OR_DISTRIBUTED_BY": {
+   "맞음": 8,
+   "애매": 2
+  }
+ },
+ "sample": [
+  {
+   "h": "허진호",
+   "r": "DIRECTED",
+   "t": "천문: 하늘에 묻는다",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2019"
+   },
+   "source_doc": "최민식",
+   "evidence": "허진호 감독의 영화 《천문: 하늘에 묻는다》",
+   "origin": "llm",
+   "triple_id": "t:61a8d4cecce8808b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김지운 (영화 감독)",
+   "r": "DIRECTED",
+   "t": "선물 (2009년 영화)",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2009",
+    "original_name": "선물"
+   },
+   "source_doc": "김지운 (영화 감독)",
+   "evidence": "2009년  영화  《선물》 ... 각본 & 감독 & 제작",
+   "origin": "llm",
+   "triple_id": "t:5bed47b5f00f6292",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "강제규",
+   "r": "DIRECTED",
+   "t": "쉬리",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "송강호",
+   "evidence": "1999년에는 강제규 감독의 영화 《쉬리》에 이장길 역할로 출연했다.",
+   "origin": "llm",
+   "triple_id": "t:8467a726e095eec2",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "박찬욱",
+   "r": "DIRECTED",
+   "t": "3인조",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "original_name": "삼인조"
+   },
+   "source_doc": "박찬욱",
+   "evidence": "1997년 《3인조》",
+   "origin": "llm",
+   "triple_id": "t:a7b25da9b5bedb90",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "박찬욱",
+   "r": "DIRECTED",
+   "t": "달은... 해가 꾸는 꿈",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "박찬욱",
+   "evidence": "1992년 《달은... 해가 꾸는 꿈》",
+   "origin": "llm",
+   "triple_id": "t:23bd2deea9ea95c4",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "봉준호",
+   "r": "DIRECTED",
+   "t": "기생충 (영화)",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "송강호",
+   "evidence": "2019년 송강호는 봉준호 감독의 영화 《기생충》에 캐스팅 되어",
+   "origin": "llm",
+   "triple_id": "t:ab19a49ced9f3b8f",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "강제규",
+   "r": "DIRECTED",
+   "t": "은행나무 침대",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "강제규",
+   "evidence": "1996년 영화 《은행나무 침대》 ... 감독 & 각본",
+   "origin": "llm",
+   "triple_id": "t:76d093b45d55754c",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "봉준호",
+   "r": "DIRECTED",
+   "t": "기생충 (영화)",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "기생충 (영화)",
+   "evidence": "봉준호의 일곱 번째 장편 영화",
+   "origin": "llm",
+   "triple_id": "t:7fd38e7b8f997161",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김지운 (영화 감독)",
+   "r": "DIRECTED",
+   "t": "좋은 놈, 나쁜 놈, 이상한 놈",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2008"
+   },
+   "source_doc": "김지운 (영화 감독)",
+   "evidence": "2008년  영화  《좋은 놈, 나쁜 놈, 이상한 놈》 ... 각본 & 감독 & 제작",
+   "origin": "llm",
+   "triple_id": "t:73c7935bf1301dba",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김지운 (영화 감독)",
+   "r": "DIRECTED",
+   "t": "카워드",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2014"
+   },
+   "source_doc": "김지운 (영화 감독)",
+   "evidence": "2014년  영화  《카워드》 ... 각색 & 감독",
+   "origin": "llm",
+   "triple_id": "t:6412cd7b1aae3ab9",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "권혁풍",
+   "r": "ACTED_IN",
+   "t": "인사동 스캔들",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "한 사장",
+    "year": "2009"
+   },
+   "source_doc": "권혁풍",
+   "evidence": "2009년 《인사동 스캔들》 - 한 사장 역",
+   "origin": "llm",
+   "triple_id": "t:c314d079064f074b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "한보배",
+   "r": "ACTED_IN",
+   "t": "복수는 나의 것 (2002년 영화)",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "유선"
+   },
+   "source_doc": "복수는 나의 것 (2002년 영화)",
+   "evidence": "한보배 - 유선 역",
+   "origin": "llm",
+   "triple_id": "t:b36b05f40ff55fcf",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김병옥 (배우)",
+   "r": "ACTED_IN",
+   "t": "원더풀 라디오",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "임 국장",
+    "year": "2012"
+   },
+   "source_doc": "김병옥 (배우)",
+   "evidence": "2012년 《원더풀 라디오》 ... 임 국장 역",
+   "origin": "llm",
+   "triple_id": "t:f41e68acb78a6c7b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "권혁풍",
+   "r": "ACTED_IN",
+   "t": "빛나는 거짓",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "출판사 사장",
+    "year": "2005"
+   },
+   "source_doc": "권혁풍",
+   "evidence": "2005년 《빛나는 거짓》 - 출판사 사장 역",
+   "origin": "llm",
+   "triple_id": "t:30dbe6516a945dad",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "권혁풍",
+   "r": "ACTED_IN",
+   "t": "내부자들: 디 오리지널",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "석명관",
+    "year": "2015"
+   },
+   "source_doc": "권혁풍",
+   "evidence": "2015년 《내부자들: 디 오리지널》 - 석명관 역",
+   "origin": "llm",
+   "triple_id": "t:e7dc10ba71ec0cf5",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "이정은 (1970년)",
+   "r": "ACTED_IN",
+   "t": "특종: 량첸살인기",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "여인숙 주인",
+    "year": "2015"
+   },
+   "source_doc": "이정은 (1970년)",
+   "evidence": "2015년 영화 《특종: 량첸살인기》 ... 여인숙 주인 역",
+   "origin": "llm",
+   "triple_id": "t:ed2d59631cac54c0",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "이설구",
+   "r": "ACTED_IN",
+   "t": "밀정 (영화)",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "오남원"
+   },
+   "source_doc": "밀정 (영화)",
+   "evidence": "이설구 : 오남원 역",
+   "origin": "llm",
+   "triple_id": "t:e64ffff186615c6b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김진구 (배우)",
+   "r": "ACTED_IN",
+   "t": "미씽: 사라진 여자",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "석호 모"
+   },
+   "source_doc": "김진구 (배우)",
+   "evidence": "2016년 《미씽: 사라진 여자》... 석호 모 역",
+   "origin": "llm",
+   "triple_id": "t:c5d3f5a53bbe0da2",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "이병헌",
+   "r": "ACTED_IN",
+   "t": "좋은 놈, 나쁜 놈, 이상한 놈",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2008"
+   },
+   "source_doc": "이병헌",
+   "evidence": "이후 《누구나 비밀은 있다》(2004), 《달콤한 인생》(2005), 《그해 여름》(2006), 《좋은 놈, 나쁜 놈, 이상한 놈》(2008) 등의 영화에 출연하였다.",
+   "origin": "llm",
+   "triple_id": "t:45a72489d37f383e",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "배두나",
+   "r": "ACTED_IN",
+   "t": "터널",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "character": "세현",
+    "year": "2016"
+   },
+   "source_doc": "배두나",
+   "evidence": "2016년 영화 《터널》 ... 세현 역",
+   "origin": "llm",
+   "triple_id": "t:47ce5d4825b5a624",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "박상연",
+   "r": "WROTE",
+   "t": "화려한 휴가",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2007"
+   },
+   "source_doc": "박상연",
+   "evidence": "2007년 《화려한 휴가》, 기획시대",
+   "origin": "llm",
+   "triple_id": "t:7ee16ad79450c0a3",
+   "verdict": "애매",
+   "note": "문서의 영화 목록에 제목과 제작사만 있고 맡은 역할은 없다. 머리말의 직업(영화 각본가)으로 짐작한 관계다."
+  },
+  {
+   "h": "박찬욱",
+   "r": "WROTE",
+   "t": "휴머니스트",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "박찬욱",
+   "evidence": "《휴머니스트》 (2001년)",
+   "origin": "llm",
+   "triple_id": "t:6e359afa9f540c3f",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "존 론슨",
+   "r": "WROTE",
+   "t": "옥자",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "옥자",
+   "evidence": "존 론슨이 공동 각본가로 참여하였다.",
+   "origin": "llm",
+   "triple_id": "t:a4b4ca215331a7db",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "강제규",
+   "r": "WROTE",
+   "t": "민우씨 오는 날",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "강제규",
+   "evidence": "2014년 영화 《민우씨 오는 날》 ... 감독 & 각본",
+   "origin": "llm",
+   "triple_id": "t:b93d4ea740613bd1",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "박찬욱",
+   "r": "WROTE",
+   "t": "미쓰 홍당무",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "박찬욱",
+   "evidence": "《미쓰 홍당무》 (2008년)",
+   "origin": "llm",
+   "triple_id": "t:1a3fefb01293b8ca",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "압둘라티프 케시시",
+   "r": "WROTE",
+   "t": "가장 따뜻한 색, 블루",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "가장 따뜻한 색, 블루",
+   "evidence": "압둘라티프 케시시가 감독, 제작, 각본을 맡은 2013년 프랑스의 로맨틱 성장 드라마 영화이다.",
+   "origin": "llm",
+   "triple_id": "t:c3ffbb8a6cfdb8d7",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "김지운 (영화 감독)",
+   "r": "WROTE",
+   "t": "사랑의 힘",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "1998"
+   },
+   "source_doc": "김지운 (영화 감독)",
+   "evidence": "1998년  영화  《사랑의 힘》 ... 각본 & 감독",
+   "origin": "llm",
+   "triple_id": "t:94c2703c0ec1a5a6",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "켈리 마스터슨",
+   "r": "WROTE",
+   "t": "설국열차",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "설국열차",
+   "evidence": "각본은 봉준호와 켈리 마스터슨이",
+   "origin": "llm",
+   "triple_id": "t:a25110b9437f891d",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "이무영 (영화 감독)",
+   "r": "WROTE",
+   "t": "공동경비구역 JSA",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {
+    "year": "2000"
+   },
+   "source_doc": "이무영 (영화 감독)",
+   "evidence": "2000년 영화 《공동경비구역 JSA》",
+   "origin": "llm",
+   "triple_id": "t:924cc1ac731baf1f",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "박찬욱",
+   "r": "WROTE",
+   "t": "아나키스트",
+   "head_type": "Person",
+   "tail_type": "Movie",
+   "props": {},
+   "source_doc": "박찬욱",
+   "evidence": "《아나키스트》 (2000년)",
+   "origin": "llm",
+   "triple_id": "t:fefa98bf9788dc51",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "끝까지 간다",
+   "r": "HAS_GENRE",
+   "t": "블랙 코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "이선균",
+   "evidence": "범죄/블랙 코미디 《끝까지 간다》(2014)",
+   "origin": "llm",
+   "triple_id": "t:7e4df1ebf9311ccb",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "넘버 3",
+   "r": "HAS_GENRE",
+   "t": "조폭 코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "넘버 3",
+   "evidence": "대한민국의 조폭 코미디 영화로",
+   "origin": "llm",
+   "triple_id": "t:6c5c06623b2fed63",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "복수는 나의 것 (2002년 영화)",
+   "r": "HAS_GENRE",
+   "t": "하드보일드",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "송강호",
+   "evidence": "대한민국 첫 하드보일드 장르의 영화",
+   "origin": "llm",
+   "triple_id": "t:aaa2ea3361df2613",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "조용한 가족",
+   "r": "HAS_GENRE",
+   "t": "코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "송강호",
+   "evidence": "김지운 감독의 코미디, 범죄 영화 《조용한 가족》",
+   "origin": "llm",
+   "triple_id": "t:d14d0905dc9709ad",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "살인의 추억",
+   "r": "HAS_GENRE",
+   "t": "코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "살인의 추억",
+   "evidence": "살인의 추억은 이미 친숙한 범죄 장르를 사회풍자와 코미디와 섞어, 극의 핵심 캐릭터들의 인간미 넘치는 절망을 포함한 모든 것을 포착해낸다.",
+   "origin": "llm",
+   "triple_id": "t:158a53f7f758f09f",
+   "verdict": "애매",
+   "note": "원문은 범죄 장르를 코미디와 섞었다는 평이다. 장르로 단정하기 어렵다."
+  },
+  {
+   "h": "괴물 (2006년 영화)",
+   "r": "HAS_GENRE",
+   "t": "괴수",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {
+    "original_name": "괴수 영화"
+   },
+   "source_doc": "봉준호",
+   "evidence": "한국 유일의 블록버스터 괴수 영화 《괴물》",
+   "origin": "llm",
+   "triple_id": "t:d39c3d98b935758a",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "마더 (2009년 영화)",
+   "r": "HAS_GENRE",
+   "t": "드라마",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "마더 (2009년 영화)",
+   "evidence": "대한민국의 스릴러 드라마 영화이다.",
+   "origin": "llm",
+   "triple_id": "t:a81710fa604fb04f",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "기생충 (영화)",
+   "r": "HAS_GENRE",
+   "t": "블랙 코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {
+    "original_name": "블랙코미디"
+   },
+   "source_doc": "최우식",
+   "evidence": "봉준호 감독의 블랙코미디 영화 《기생충》에서",
+   "origin": "llm",
+   "triple_id": "t:a85dccac59880fd9",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "가문의 영광",
+   "r": "HAS_GENRE",
+   "t": "코미디",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "김정은 (배우)",
+   "evidence": "2002년에 출연한 코미디 영화 《가문의 영광》",
+   "origin": "llm",
+   "triple_id": "t:a2087b7533af41ac",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "후아유",
+   "r": "HAS_GENRE",
+   "t": "멜로",
+   "head_type": "Movie",
+   "tail_type": "Genre",
+   "props": {},
+   "source_doc": "조승우",
+   "evidence": "멜로 영화 《후아유》",
+   "origin": "llm",
+   "triple_id": "t:ff6157444bed0ca7",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "기생충 (영화)",
+   "r": "HAS_THEME",
+   "t": "사회적 불평등",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "기생충 (영화)",
+   "evidence": "기생충의 주된 주제는 계급투쟁, 사회적 불평등, 경제적 불평등이다.",
+   "origin": "llm",
+   "triple_id": "t:a90591635be12f2f",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "살인의 추억",
+   "r": "HAS_THEME",
+   "t": "1980년대 대한민국의 사회상",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "살인의 추억",
+   "evidence": "봉준호 감독의 영화답게 1980년대 대한민국의 사회상을 풍자하는 것에도 신경썼다.",
+   "origin": "llm",
+   "triple_id": "t:95ba11a05ad20c03",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "말아톤",
+   "r": "HAS_THEME",
+   "t": "사회와 소통",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "말아톤",
+   "evidence": "자폐성 장애를 가진 청년이 마라톤을 통해 사회와 소통해 나가는 과정을 그린 영화",
+   "origin": "llm",
+   "triple_id": "t:f1b8198c046c1f89",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "밀정 (영화)",
+   "r": "HAS_THEME",
+   "t": "항일 무장단체 의열단",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "송강호",
+   "evidence": "항일 무장단체 의열단을 소재로 한 영화 《밀정》",
+   "origin": "llm",
+   "triple_id": "t:27e0b384780990c8",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "복수는 나의 것 (2002년 영화)",
+   "r": "HAS_THEME",
+   "t": "복수",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "복수는 나의 것 (2002년 영화)",
+   "evidence": "동진(송강호)은 복수심에 불타게 되고",
+   "origin": "llm",
+   "triple_id": "t:dc72ba12a407d2a1",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "명량 (영화)",
+   "r": "HAS_THEME",
+   "t": "명량 해전",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "명량 (영화)",
+   "evidence": "정유재란 초반에 일어난 명량 해전을 소재로 한 본 작품",
+   "origin": "llm",
+   "triple_id": "t:ebdfe5b89d606b7a",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "설국열차",
+   "r": "HAS_THEME",
+   "t": "기상 이변",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "설국열차",
+   "evidence": "지구온난화 문제와 심각한 기상 이변",
+   "origin": "llm",
+   "triple_id": "t:d6d417d5c283f4b6",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "설국열차",
+   "r": "HAS_THEME",
+   "t": "빈부격차",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "설국열차",
+   "evidence": "날로 갈수록 심화되고 있는 빈부격차 세태",
+   "origin": "llm",
+   "triple_id": "t:4c97bf170c110118",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "공동경비구역 JSA",
+   "r": "HAS_THEME",
+   "t": "남북 분단",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "박찬욱",
+   "evidence": "남북 분단을 소재로 한 박상연의 소설 'DMZ'를 영화화 한 《공동경비구역 JSA》",
+   "origin": "llm",
+   "triple_id": "t:c17fa2a6a5cc12c5",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "플란다스의 개 (영화)",
+   "r": "HAS_THEME",
+   "t": "강아지 실종사건",
+   "head_type": "Movie",
+   "tail_type": "Theme",
+   "props": {},
+   "source_doc": "봉준호",
+   "evidence": "아파트 단지에서 벌어진 강아지 실종사건을 다룬 코미디 영화",
+   "origin": "llm",
+   "triple_id": "t:1b9b59b4db2ec489",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "공동경비구역 JSA",
+   "r": "SET_IN",
+   "t": "비무장 지대 공동경비구역",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "공동경비구역 JSA",
+   "evidence": "비무장 지대 공동경비구역 내 북한 경계초소에서 북한 군인 두 명이 사망하는 사건이 발생했다.",
+   "origin": "llm",
+   "triple_id": "t:c029b6b7f21b1afa",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "괴물 (2006년 영화)",
+   "r": "SET_IN",
+   "t": "원효대교 북단",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "괴물 (2006년 영화)",
+   "evidence": "남일은 뚱게바라의 도움으로 현서가 원효대교 북단에 있다는 것을 알게 된다.",
+   "origin": "llm",
+   "triple_id": "t:bcf5c03b8d92ccfd",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "명량 (영화)",
+   "r": "SET_IN",
+   "t": "정유재란 초반",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "명량 (영화)",
+   "evidence": "정유재란 초반에 일어난 명량 해전을 소재로 한 본 작품",
+   "origin": "llm",
+   "triple_id": "t:e44e84364554f997",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "후아유",
+   "r": "SET_IN",
+   "t": "현실과 사이버 공간",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "조승우",
+   "evidence": "현실과 사이버 공간에서 엇갈리는 남녀의 사랑 이야기",
+   "origin": "llm",
+   "triple_id": "t:11f0a35fdaa1bb20",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "좋은 놈, 나쁜 놈, 이상한 놈",
+   "r": "SET_IN",
+   "t": "만주국의 사막 황무지",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "좋은 놈, 나쁜 놈, 이상한 놈",
+   "evidence": "제2차 세계 대전이 발발하기 몇 달 전인 1939년, 만주국의 사막 황무지.",
+   "origin": "llm",
+   "triple_id": "t:d9f56295b85dcc2d",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "괴물 (2006년 영화)",
+   "r": "SET_IN",
+   "t": "서울 한강",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "봉준호",
+   "evidence": "서울 한강에 나타난 느닷없이 괴생물체에 맞선 한 가족의 사투",
+   "origin": "llm",
+   "triple_id": "t:e114d3e5ff71b96a",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "옥자",
+   "r": "SET_IN",
+   "t": "한국과 미국",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "옥자",
+   "evidence": "한국과 미국을 오가는 둘의 모험",
+   "origin": "llm",
+   "triple_id": "t:d74e0c8e45f7aeef",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "플란다스의 개 (영화)",
+   "r": "SET_IN",
+   "t": "중산층 아파트 단지",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "플란다스의 개 (영화)",
+   "evidence": "사건의 배경이 되는 중산층 아파트 단지",
+   "origin": "llm",
+   "triple_id": "t:fee84b86da69c9fa",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "달콤한 인생 (2005년 영화)",
+   "r": "SET_IN",
+   "t": "고급스런 스카이 라운지",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "김지운 (영화 감독)",
+   "evidence": "《달콤한 인생》의 고급스런 스카이 라운지",
+   "origin": "llm",
+   "triple_id": "t:20ad2a589f356de9",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "올드보이",
+   "r": "SET_IN",
+   "t": "1988년",
+   "head_type": "Movie",
+   "tail_type": "Setting",
+   "props": {},
+   "source_doc": "올드보이",
+   "evidence": "1988년, 평범한 회사원 오대수는 술에 취해 난동을 부리다 체포되어",
+   "origin": "llm",
+   "triple_id": "t:10642e9febece65b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "마더 (2009년 영화)",
+   "r": "WON_AWARD",
+   "t": "미국 캔자스시티비평가협회",
+   "head_type": "Movie",
+   "tail_type": "Award",
+   "props": {
+    "year": "2011",
+    "award_category": "최우수 외국영화상"
+   },
+   "source_doc": "마더 (2009년 영화)",
+   "evidence": "미국 캔자스시티비평가협회 최우수 외국영화상",
+   "origin": "llm",
+   "triple_id": "t:aeb40fc45d2bbb30",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "태극기 휘날리며",
+   "r": "WON_AWARD",
+   "t": "아시아 태평양 영화제",
+   "head_type": "Movie",
+   "tail_type": "Award",
+   "props": {
+    "award_category": "작품상",
+    "original_name": "아시아-태평양 영화제"
+   },
+   "source_doc": "강제규",
+   "evidence": "이 외에도 강제규는 이 작품을 통해 제50회 아시아-태평양 영화제에서 최고 감독상과 작품상을 수상하였다.",
+   "origin": "llm",
+   "triple_id": "t:a3fc4540c81139eb",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "공동경비구역 JSA",
+   "r": "WON_AWARD",
+   "t": "도빌아시아영화제",
+   "head_type": "Movie",
+   "tail_type": "Award",
+   "props": {
+    "year": "2001",
+    "award_category": "최우수작품상"
+   },
+   "source_doc": "박찬욱",
+   "evidence": "2001년 도빌아시아영화제 최우수작품상",
+   "origin": "llm",
+   "triple_id": "t:ddde72bd06bfba7c",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "마더 (2009년 영화)",
+   "r": "WON_AWARD",
+   "t": "부일영화상",
+   "head_type": "Movie",
+   "tail_type": "Award",
+   "props": {
+    "award_category": "촬영상"
+   },
+   "source_doc": "마더 (2009년 영화)",
+   "evidence": "촬영상",
+   "origin": "llm",
+   "triple_id": "t:2a9ea1b6e71ef86d",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "틸다 스윈튼",
+   "r": "WON_AWARD",
+   "t": "캔자스시티비평가협회상",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "year": "2007",
+    "award_category": "여우조연상"
+   },
+   "source_doc": "틸다 스윈튼",
+   "evidence": "2007년 캔자스시티비평가협회상 여우조연상",
+   "origin": "llm",
+   "triple_id": "t:d2446eeaf6a3ec8a",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "전지현",
+   "r": "WON_AWARD",
+   "t": "맥스무비 최고의 영화상",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "year": "2016",
+    "award_category": "최고의 여자배우상",
+    "edition": "제11회",
+    "original_name": "제11회 맥스무비 최고의 영화상"
+   },
+   "source_doc": "암살 (2015년 영화)",
+   "evidence": "2016년 제11회 맥스무비 최고의 영화상 최고의 여자배우상 - 전지현",
+   "origin": "llm",
+   "triple_id": "t:d5e99618aa9555f1",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "강제규",
+   "r": "WON_AWARD",
+   "t": "백상예술대상",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "year": "2004",
+    "award_category": "영화부문 작품상"
+   },
+   "source_doc": "강제규",
+   "evidence": "2004년 제40회 백상예술대상 영화부문 작품상",
+   "origin": "llm",
+   "triple_id": "t:cfd7c5ae376c24bb",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "강제규",
+   "r": "WON_AWARD",
+   "t": "백상예술대상",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "year": "1993",
+    "award_category": "영화부문 시나리오상"
+   },
+   "source_doc": "강제규",
+   "evidence": "1993년 제29회 백상예술대상 영화부문 시나리오상",
+   "origin": "llm",
+   "triple_id": "t:afcfda471f8551b0",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "변희봉",
+   "r": "WON_AWARD",
+   "t": "백상예술대상",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "year": "1985",
+    "award_category": "TV부문 인기상",
+    "edition": "제21회",
+    "original_name": "제21회 백상예술대상"
+   },
+   "source_doc": "변희봉",
+   "evidence": "1985년 제21회 백상예술대상 TV부문 인기상",
+   "origin": "llm",
+   "triple_id": "t:42c8b678868bf86d",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "최우식",
+   "r": "WON_AWARD",
+   "t": "부산 국제 영화제",
+   "head_type": "Person",
+   "tail_type": "Award",
+   "props": {
+    "award_category": "올해의 배우상"
+   },
+   "source_doc": "최우식",
+   "evidence": "이 작품으로 그는 청룡영화상 신인상, 부산 국제 영화제 올해의 배우상을 비롯해 다수의 영화제의 신인 연기상을 휩쓸었다.",
+   "origin": "llm",
+   "triple_id": "t:449a8b5c7841d08c",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "화려한 휴가",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "기획시대",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "박상연",
+   "evidence": "2007년 《화려한 휴가》, 기획시대",
+   "origin": "llm",
+   "triple_id": "t:921eee0eede07796",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "옥자",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "플랜 B 엔터테인먼트",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "옥자",
+   "evidence": "플랜 B 엔터테인먼트가 공동 제작사로 합류했다.",
+   "origin": "llm",
+   "triple_id": "t:8c36da6157af3813",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "설국열차",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "CJ E&M",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "설국열차",
+   "evidence": "대한민국의 배급은 CJ E&M이 맡았고",
+   "origin": "llm",
+   "triple_id": "t:a774dc42cc6f602b",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "악마를 보았다",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "씨즈 엔터테인먼트",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "악마를 보았다",
+   "evidence": "공동제작: 씨즈 엔터테인먼트",
+   "origin": "llm",
+   "triple_id": "t:afb31a8247d9be2c",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "기생충 (영화)",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "Koch Films",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "기생충 (영화)",
+   "evidence": "이 영화의 권리는 독일어권(Koch Films), 프랑스어 권역(The Jokers Films)과 일본(Bitters End)에도 사전 판매되었다.",
+   "origin": "llm",
+   "triple_id": "t:41c22c09799bac66",
+   "verdict": "애매",
+   "note": "원문은 독일어권 권리를 사전 구매했다고만 적었다."
+  },
+  {
+   "h": "올드보이",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "타르탄 필름(Tartan films)",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "올드보이",
+   "evidence": "미국에서는 타르탄 필름(Tartan films) 배급으로 2005년 3월 25일 개봉했다.",
+   "origin": "llm",
+   "triple_id": "t:d7ae3bb5a8f4f123",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "플란다스의 개 (영화)",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "매그놀리아 픽처스",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "플란다스의 개 (영화)",
+   "evidence": "이 영화의 미국 내 개봉권은 2009년 여름 후반 매그놀리아 픽처스에 의해 인수되었다.",
+   "origin": "llm",
+   "triple_id": "t:a3402449deca6c12",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "악마를 보았다",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "소프트뱅크 벤처스 코리아",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "악마를 보았다",
+   "evidence": "제공: 소프트뱅크 벤처스 코리아, 쇼박스(주)미디어플렉스",
+   "origin": "llm",
+   "triple_id": "t:e8cb7a4bbaff7123",
+   "verdict": "애매",
+   "note": "원문은 '제공'으로 적었다. 제작이나 배급이 아니라 투자일 수 있다."
+  },
+  {
+   "h": "기생충 (영화)",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "Madman Films",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "기생충 (영화)",
+   "evidence": "이 영화는 2019년 6월 27일에 Madman Films 배급으로 호주와 뉴질랜드에서 개봉되었고",
+   "origin": "llm",
+   "triple_id": "t:e167f36e83185d53",
+   "verdict": "맞음",
+   "note": ""
+  },
+  {
+   "h": "기생충 (영화)",
+   "r": "PRODUCED_OR_DISTRIBUTED_BY",
+   "t": "커존 아티피셜 아이",
+   "head_type": "Movie",
+   "tail_type": "Company",
+   "props": {},
+   "source_doc": "기생충 (영화)",
+   "evidence": "칸 영화제에서 영국의 영화사 커존 아티피셜 아이는 영화의 판권을 구매하고 영국과 아일랜드에 라이선스를 받아 현지 배급 계약을 맺었으며",
+   "origin": "llm",
+   "triple_id": "t:fa6101e11d780af1",
+   "verdict": "맞음",
+   "note": ""
+  }
+ ],
+ "missing_relations": [
+  {
+   "movie": "가장 따뜻한 색, 블루",
+   "relation": "ACTED_IN",
+   "clues": [
+    "== 출연 =="
+   ],
+   "reason": "원문 한계: 출연 절이 비어 있고 본문에도 배우 이름이 없다"
+  },
+  {
+   "movie": "괴물 (2006년 영화)",
+   "relation": "WROTE",
+   "clues": [
+    "2009년, 강풀이 각본을 맡아 서울 청계천을 배경으로 《괴물 2》의 시나리오를 구상했지만 청계천이 이명박 대통령의 상징물이라는 점이 걸림돌이 되었고, 청어람 관계자는 내부 논의 과정에서 적절치 않았을뿐, 외부적 압력은 없었다고 밝혔다. 이후 2014년 11월, 독특한 연예뉴스에서 관련 제작사는 2015년에 촬영을 시작해 2016년에 개봉하는 것이 목표라고"
+   ],
+   "reason": "원문 한계: 강풀은 제작되지 않은 속편의 각본가다. 이 영화의 각본가 이름은 없다"
+  },
+  {
+   "movie": "넘버 3",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "말아톤",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "명량 (영화)",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "변호인 (영화)",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "살인의 추억",
+   "relation": "WROTE",
+   "clues": [
+    "영화 \"살인의추억\"은 80년 중 후반, 전국을 공포에 휩싸이게 했던 화성연쇄살인사건을 소재로 한다. 96년 초연 된 김광림 연출의 연극 '날 보러와요'를 바탕으로, 실제 사건자료와 인터뷰를 통해 시나리오화 되었다.",
+    "제2회 대한민국영화대상: 최우수작품상, 감독상, 각본각색상",
+    "제11회 춘사영화상: 춘사대상, 감독상, 각본상",
+    "제21회 토리노영화제: 각본상, 관객상",
+    "제4회 부산영화평론가협회상: 감독상, 각본상"
+   ],
+   "reason": "원문 한계: 각본상 수상만 적혀 있고 각본가 이름은 없다"
+  },
+  {
+   "movie": "암살 (2015년 영화)",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "올드보이",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "친절한 금자씨",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  },
+  {
+   "movie": "플란다스의 개 (영화)",
+   "relation": "WROTE",
+   "clues": [],
+   "reason": "원문 한계: 문서에 각본가 이름이 없다"
+  }
+ ],
+ "known_missing": [
+  "조용한 가족 → WON_AWARD → 한국영화평론가협회상 미술상. 김지운 문서에 있으나 모델이 뽑지 않았다. Q3의 기대값에는 원문대로 넣었다."
+ ],
+ "sha256": {
+  "data/triples/triples.json": "f8617a98290feb1ad46f029d173efd6db89753021062b7a386d1bca13bdec4d3",
+  "data/aliases.json": "de5dcde5f2bb575049c1ca71dfcc9ffbef0f1497c4950a06469e49b2367d7e45",
+  "data/docs/KBS 연기대상.md": "26f077ebff3649ce3bbfd8ed8170bb513f8ad24d374f94eb4efbd13ef7c5005d",
+  "data/docs/가장 따뜻한 색, 블루.md": "14d79cadcb12b144dbb469c9b33ec8c6ef25afaf891b127ab32377e7b35d82e9",
+  "data/docs/강제규.md": "eaa2c3da64bd49025bc75890f7e2e3e4c33efad7bfc9e1885adf74daa318eaee",
+  "data/docs/고수희.md": "98ee8f2f2ff9b647f8ee737878dd569039e50019d76574bed9dfb34efe7f494c",
+  "data/docs/고아성.md": "d0093abc5e0401871ad91b349eb8a0ac04b875065b1474aa9bdd2493032139a4",
+  "data/docs/공동경비구역 JSA.md": "f070c2f9bd849861150dfc2010f0e868c6cb96021b24289c1820e1557afb9929",
+  "data/docs/괴물 (2006년 영화).md": "9d4c43da1c9cdf5fb6ec4cdc3a886274d4335f7c4293d4ede2d3137b524ccbf9",
+  "data/docs/권혁풍.md": "4ee51b491af1117e5ade938f48925bb15b2ea56f457abfe2a940e8f46c021f25",
+  "data/docs/기생충 (영화).md": "cb4ff6d3d8f970c66f2ba4257786bcc9e7fc0ee71447c0d7ae7e71c7e142cda5",
+  "data/docs/기주봉.md": "3b4e93eb867576eba8c3c687238746da646c1621b6cb37249caeeeb0f627ddc1",
+  "data/docs/김뢰하.md": "8ffb1cf8a71bf8664a8772f0e66dc076057f2f3a5b3cc940ddcfff245d70f82e",
+  "data/docs/김문학 (배우).md": "e403a0d844b7a8ab397086c6b061cf8b349b6e37af976e07ea1c43f9faee6159",
+  "data/docs/김병옥 (배우).md": "9b822dbdbc63162c306ec124c04424e493a04daf3d98e4e854ff2110232276f1",
+  "data/docs/김정은 (배우).md": "e15a4b5a31e758420dc0d5bb5c41ca378aeddb7719c5c9fc7201564e81fea543",
+  "data/docs/김지운 (영화 감독).md": "12c5ee53518a9877fb65eeb6205f53f702d9a8e70cc0c64630c7ea14d96eb4a0",
+  "data/docs/김진구 (배우).md": "e2d7ae5770300d3a0158f01a2c018de6d6e90ae2fd750fbe81f47bd6fcba09b6",
+  "data/docs/김태희.md": "2bd03438c3695856eddb935d2eb698f2c79c7e92c2c9b2d1b08cd10d46332671",
+  "data/docs/김혜자.md": "2b80fbff55d40b967e084b9b5fc474091fe7ec60bd71ed661cc1a017868bcd12",
+  "data/docs/내부자들.md": "99e4b3529cbec0d132766f99f2f928bbffb3a42d2e398c03b917307e6da4bf7d",
+  "data/docs/넘버 3.md": "14b7585e3efe0e3956bef3875b7c040a772fa1512c988ae9c76e343988d47c32",
+  "data/docs/달콤한 인생 (2005년 영화).md": "9ff4f2742e4144a07f91fb11dfe9247518302733fe622d31a9a05ee66d44d838",
+  "data/docs/류승범.md": "2dc723c51e9ee72f3a38688ecbe4e1f769bc95bdf5771af7e3fc038cfa579697",
+  "data/docs/마더 (2009년 영화).md": "7deb4289616270a6cc8496bd866cb40a4ca19e3f73489047709ec3b82fb49b62",
+  "data/docs/말아톤.md": "c85f5cbce7be4e663b8bb7384176445c40d08ec43d469ded7f7f7bd17a5691f8",
+  "data/docs/명량 (영화).md": "9f4299d177f64bd6684d5af5cf4f39d67a1d9b032ba3bdb841e1fc16242a54fe",
+  "data/docs/밀정 (영화).md": "8c0d60a051c2c99022a1c7f4bd4ee3fd631fc7dba04a7c0f6abe9a184f73aa3b",
+  "data/docs/박상연.md": "cd62202e22d26cf7192f02061ce597b527187d701a4cbf4aa2f6b0a6f8689c9b",
+  "data/docs/박찬욱.md": "066ce64bbe851ece9ab55a07e7771570e173c2164312413384575ab39bd8aabc",
+  "data/docs/배두나.md": "8f04bc041168e42a907e4aefc191e90fb4a128e7e51a94c00f13e67e0f8fbaf0",
+  "data/docs/백상예술대상.md": "af2e4baa7b0bb0ae8ab2fd116b585f94ccf9ff43ff33f0087c581f534aaeef54",
+  "data/docs/변호인 (영화).md": "177a900ce0d01120329b776b2e92f443b945178ff94675649e1e8a7ddb485750",
+  "data/docs/변희봉.md": "6696d07c6a46923d1431036bc11291a5d2446a2603ea39d63c9f1048e4f61767",
+  "data/docs/복수 삼부작.md": "75080526f237f3e0ab51afde8a7cd2131ec268726005dd9aa126cfd7abb5552b",
+  "data/docs/복수는 나의 것 (2002년 영화).md": "8c0f6af7a1672f2ee4ded76dee37233dc45548c38824bde5fa64d4019cdd3e95",
+  "data/docs/봉준호.md": "7cf880c64652b35d38807222f8baff615e910eb7750c9f32774b4cbee499e6bb",
+  "data/docs/살인의 추억.md": "81dbd93057b03b0bd429c8a2cb2fdfa8ce0554b23c36f2501ac956800c281def",
+  "data/docs/설국열차.md": "73ac27b4f2b64b226b21480780353dafa7c476585d6a88d3e9db59b90c17e072",
+  "data/docs/송강호.md": "32189cb4ed9ee5699cbf89394b6b16d699582ee724149729fab9c1484498e859",
+  "data/docs/악마를 보았다.md": "208180fa2a0648ae0d0edd5a8747df11e50e42e2bd0103a0be311e521fd4698e",
+  "data/docs/암살 (2015년 영화).md": "158c71a101d2b311706f0a9d5f354a080536b7cf72c6bc4a6a3ab1c6ecf5b721",
+  "data/docs/오달수.md": "f221a2a29ca6d9be964ca201d763cda89e6f7141f0e2a63fe50870e6826916e8",
+  "data/docs/옥자.md": "0efbc20ae0ee680b8459fa1b31c20f900afade5286cac7cb778249585d641a1c",
+  "data/docs/올드보이.md": "93eb3894c7c76ef1cd387f7e95f70d5a68d137cbca0c8ef62f46c809a9cc1600",
+  "data/docs/유지태.md": "e8413d391a50569658c91e7a264fdaca174fb5952dade2009c59c6a7917d8998",
+  "data/docs/윤제문.md": "7580a09717fc36bfd45b2b870522f71cfab5e0698b99c1b98bb73bf525e4be49",
+  "data/docs/이무영 (영화 감독).md": "355c1b5320edee9783e9f38ffb63dc7b29c723e38ee6604a6a558f9049376b2f",
+  "data/docs/이병헌.md": "e10d2aa587091c0fa2eeb824602172498615799f7a05a60f38d396f2b6016879",
+  "data/docs/이선균.md": "6929b7be39b9fa19c5721fa89a7d8dbd97dca4a53725bf6c988ed66074da4ec6",
+  "data/docs/이영애.md": "0939f1f0ea8b3b7b72389f905dae81d9d238f881cd74b3b91103aeb39d579092",
+  "data/docs/이정은 (1970년).md": "8a58adab3f49d600a3f42074fc77c32ef8e64555116722cde5699c27dbaaf5ae",
+  "data/docs/조승우.md": "798af9d5db6acb1418971d9404f02a4b3ce5c0fb3b07b8c9c4a1214f336a3fb1",
+  "data/docs/조영욱 (음악 감독).md": "8746f9c81577d6c1a112b9717606e99cc53e63a68fd2448ee3abb35abdacee49",
+  "data/docs/조완기.md": "5644df0283c739fc5a1354de4b67978f95de5fea663517a0869567f85f2127e4",
+  "data/docs/조용한 가족.md": "f05fbeeaecb473b9e604e073afc165be45201c74bca3339062cf68ec7420511c",
+  "data/docs/좋은 놈, 나쁜 놈, 이상한 놈.md": "2d316786a74138ef2e720db7cfbc67885556a15f26d9e790653b0580c73a9ff7",
+  "data/docs/최민식.md": "c720a93d0d2ffacd7e77e05319f7fa80c3383c428740e13682c62881545481fa",
+  "data/docs/최우식.md": "8375c82ff6223d16731598e5b49616067eac7dd7bd336849ed68e0fa8cb24663",
+  "data/docs/친절한 금자씨.md": "d9ee4c469a33d515004dd29177e181a68fbc94f6c80709e6934292101694688a",
+  "data/docs/틸다 스윈튼.md": "9a18aa449a6c7ab17b63572bb3b0045f9d3a881bc32fb7d9f5bd161afb7376f8",
+  "data/docs/플란다스의 개 (영화).md": "00316039f2b443554a51cce5b92dd5b64fe066d3991997f20c1833d1c33b9495"
+ }
+}

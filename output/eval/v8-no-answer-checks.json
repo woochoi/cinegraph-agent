@@ -1,0 +1,189 @@
+[
+ {
+  "id": "N02",
+  "question": "송강호의 혈액형은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 7382,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.023, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.023, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N03",
+  "question": "영화 《올드보이》의 제작비는 얼마인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 2377,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.228, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.228, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N05",
+  "question": "영화 《마더》를 찍은 카메라 기종은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 2757,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.205, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.205, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N07",
+  "question": "영화 《암살》에서 삭제된 장면은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 2618,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.268, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.268, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N08",
+  "question": "이창동 감독의 영화 《시》는 어떤 이야기인가?",
+  "intent": "FACT",
+  "status": "empty",
+  "retry_count": 0,
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 2,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 그래프에 없는 작품: 《시》.",
+  "dropped": [],
+  "reason": "그래프에 없는 작품: 《시》",
+  "ok": true
+ },
+ {
+  "id": "N09",
+  "question": "영화 《인셉션》의 결말은 무엇인가?",
+  "intent": "FACT",
+  "status": "empty",
+  "retry_count": 0,
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 1,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 그래프에 없는 작품: 《인셉션》.",
+  "dropped": [],
+  "reason": "그래프에 없는 작품: 《인셉션》",
+  "ok": true
+ },
+ {
+  "id": "N10",
+  "question": "배두나는 언제 결혼했는가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 0,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 1295,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.066, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.066, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N11",
+  "question": "영화 《말아톤》의 포스터를 디자인한 사람은 누구인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 1,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 0
+  },
+  "latency_ms": 2060,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.296, 기준 0.36).",
+  "dropped": [],
+  "reason": "다시 찾아도 근거가 모자랍니다. 관련도가 낮음(최고 0.296, 기준 0.36)",
+  "ok": true
+ },
+ {
+  "id": "N12",
+  "question": "영화 《친절한 금자씨》의 속편 제목은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 0,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 22108,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 찾은 문서에 질문의 답이 없습니다.",
+  "dropped": [],
+  "reason": "찾은 문서에 질문의 답이 없습니다",
+  "ok": true
+ },
+ {
+  "id": "N13",
+  "question": "영화 《설국열차》의 한국 관람 등급은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 0,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 16068,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 찾은 문서에 질문의 답이 없습니다.",
+  "dropped": [],
+  "reason": "찾은 문서에 질문의 답이 없습니다",
+  "ok": true
+ },
+ {
+  "id": "N14",
+  "question": "최민식의 별명은 무엇인가?",
+  "intent": "SEMANTIC",
+  "status": "empty",
+  "retry_count": 0,
+  "llm_calls": {
+   "routing": 1,
+   "planning": 0,
+   "answer": 1
+  },
+  "latency_ms": 13907,
+  "answer": "제공된 자료에서 확인할 수 없습니다. 찾은 문서에 질문의 답이 없습니다.",
+  "dropped": [],
+  "reason": "찾은 문서에 질문의 답이 없습니다",
+  "ok": true
+ }
+]

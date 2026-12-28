@@ -1,0 +1,12 @@
+{
+  "doc": "백상예술대상",
+  "model": "claude-haiku-5-5",
+  "prompt": "v1",
+  "seconds": 1.7,
+  "usd": 0.0003481,
+  "input_tokens": 2616,
+  "output_tokens": 173,
+  "rule": [],
+  "llm": [],
+  "rejected": []
+}

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "Q1",
+  "intent": "FACT",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 471,
+  "model_text": true
+ },
+ {
+  "id": "Q2",
+  "intent": "INTERSECTION",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 1114,
+  "model_text": false
+ },
+ {
+  "id": "Q3",
+  "intent": "COMPOSITE",
+  "status": "ok",
+  "ok": false,
+  "missing": [
+   "movie:조용한 가족"
+  ],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 3402,
+  "model_text": true
+ },
+ {
+  "id": "Q4",
+  "intent": "FACT",
+  "status": "empty",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 0
+  },
+  "latency_ms": 3,
+  "model_text": false
+ },
+ {
+  "id": "Q5",
+  "intent": "FACT",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 564,
+  "model_text": true
+ },
+ {
+  "id": "Q6",
+  "intent": "FACT",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 2771,
+  "model_text": true
+ },
+ {
+  "id": "Q7",
+  "intent": "FACT",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 1653,
+  "model_text": true
+ },
+ {
+  "id": "Q8",
+  "intent": "COMPOSITE",
+  "status": "ok",
+  "ok": true,
+  "missing": [],
+  "llm_calls": {
+   "routing": 0,
+   "answer": 1
+  },
+  "latency_ms": 1350,
+  "model_text": true
+ }
+]

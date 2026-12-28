@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Q1",
+  "question": "영화 《기생충》의 감독은 누구인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 1,
+  "found": 1,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q2",
+  "question": "봉준호 감독과 배우 송강호가 함께한 영화는 무엇인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 4,
+  "found": 4,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q3",
+  "question": "송강호가 출연한 영화 중 영화 자체가 상을 받은 작품은 무엇인가? 배우나 감독 개인이 받은 상만 있는 영화는 뺀다.",
+  "status": "ok",
+  "reason": null,
+  "expected": 10,
+  "found": 9,
+  "missing": [
+   "movie:조용한 가족"
+  ],
+  "extra": [],
+  "ok": false
+ },
+ {
+  "id": "Q4",
+  "question": "영화 《TEST-NOT-FOUND-001》의 감독은 누구인가?",
+  "status": "not_found",
+  "reason": "그래프에 없는 작품: 《TEST-NOT-FOUND-001》",
+  "expected": 0,
+  "found": 0,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q5",
+  "question": "영화 《설국열차》의 각본을 쓴 사람은 누구인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 2,
+  "found": 2,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q6",
+  "question": "이무영이 각본을 쓴 영화는 무엇인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 6,
+  "found": 6,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q7",
+  "question": "봉준호가 감독한 영화에 각본가로 참여한 다른 사람은 누구인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 4,
+  "found": 4,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ },
+ {
+  "id": "Q8",
+  "question": "봉준호 감독과 배우 송강호가 함께한 영화 중 봉준호가 각본도 쓴 작품은 무엇인가?",
+  "status": "ok",
+  "reason": null,
+  "expected": 2,
+  "found": 2,
+  "missing": [],
+  "extra": [],
+  "ok": true
+ }
+]
