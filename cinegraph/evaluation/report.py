@@ -11,6 +11,7 @@ from cinegraph.visualization import graph_view
 
 START, END = "<!-- 회고 시작: 이 줄과 끝 줄 사이는 직접 쓰는 곳이다. report 명령이 지우지 않는다 -->", "<!-- 회고 끝 -->"
 EMPTY = "_아직 쓰지 않았습니다. 만든 사람이 직접 적습니다._"
+SAMPLE_TRIPLE = "t:35cab03f1f4e039a"  # 삼중항 ID를 설명할 때 쓰는 예시
 OK, NO, UNKNOWN = "충족", "미충족", "미확인"
 
 
@@ -83,6 +84,9 @@ def build_report(root=build.ROOT):
         view = list(csv.DictReader(f))
     note = reflection(root / "REPORT.md")
     examples, types, versions = rag_tables(root)
+    triples = load("data/triples/triples.json")
+    sample = next(x for x in triples if x["triple_id"] == SAMPLE_TRIPLE)
+    same = [x for x in triples if (x["h"], x["r"], x["t"]) == (sample["h"], sample["r"], sample["t"])]
     by = {(r["id"], r["graph_version"]): r for r in rows}
     ids = list(dict.fromkeys(r["id"] for r in rows))
     human = lambda r: r["human_verdict"] + (" (재검토)" if r["review_status"] == verdicts.REVIEW else "") if r["human_verdict"] else "판정 대기"
@@ -110,6 +114,22 @@ def build_report(root=build.ROOT):
     ("봉준호와 송강호의 영화 중 봉준호가 각본도 쓴 것은?", "감독, 출연, 각본", "아니요")])}
 
 자료는 한국어 위키백과 {count}건이다. 교안의 예시 데이터는 쓰지 않고 문서를 새로 모아 삼중항 {meta['triples']:,}행을 만들었다. 모든 편수와 순위는 이 {count}건 안에서 센 값이며 실제 전체 편수가 아니다.
+
+### 삼중항 ID
+
+삼중항마다 `{sample['triple_id']}` 같은 ID가 있다. 순서대로 붙인 번호가 아니라 **내용으로 계산한 값**이라, 내용이 같으면 언제나 같은 ID가 나온다.
+
+{table(["부분", "뜻"], [
+    ("`t:`", "삼중항(triple) 표시. `person:`, `movie:` 같은 다른 ID와 구별한다"),
+    (f"`{sample['triple_id'][2:]}`", "인물, 관계, 작품, 출처 문서, 근거 문장 등을 합쳐 SHA-256으로 계산한 값의 앞 16자리")])}
+
+이 ID는 "{sample['h']} → {sample['r']} → {sample['t']}"를 가리키고, 출처는 "{sample['source_doc']}" 문서다. 순서 번호를 쓰지 않은 이유는 세 가지다.
+
+- **다시 만들어도 그대로다.** 문서를 더해도 기존 ID가 밀리지 않아, 저장한 답변의 근거가 엉뚱한 줄을 가리키지 않는다.
+- **바뀐 것을 알아챌 수 있다.** 근거 문장이 한 글자만 달라져도 다시 계산한 값이 ID와 달라진다.
+- **같은 사실도 근거별로 구별한다.** 위 사실은 근거가 다른 {len(same)}줄로 저장되어 ID도 {len(same)}개다. 편수는 영화 ID로 세므로 중복되지 않는다.
+
+답변에는 긴 ID 대신 `[T1]`, `[T2]`처럼 짧은 번호를 보여 준다. 짧은 번호는 답변마다 새로 붙는다.
 
 ## 2. 스키마 변경
 

@@ -1,4 +1,5 @@
 """보고서가 사람이 쓴 글과 판정을 지키는지, 새 환경에서 점검이 막히지 않는지 본다."""
+import json
 import re
 import shutil
 from pathlib import Path
@@ -7,6 +8,7 @@ import pytest
 
 from cinegraph import doctor
 from cinegraph.evaluation import report, verdicts
+from cinegraph.ingestion import extract
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -61,6 +63,17 @@ def test_flow_diagram_names_every_node_in_the_code(copy):
     assert len(nodes) == 13
     assert {n for n in nodes if n not in picture} == set()
     assert all(n in section for n in nodes)
+
+
+@pytest.mark.data
+def test_triple_id_is_computed_from_its_content():
+    """README와 보고서의 설명대로, 저장된 ID는 내용으로 다시 계산해도 같다."""
+    rows = json.loads((ROOT / "data/triples/triples.json").read_text(encoding="utf-8"))
+    fields = ("h", "head_type", "r", "t", "props", "source_doc", "evidence", "origin")
+    assert [r["triple_id"] for r in rows if extract.make_row(*(r[k] for k in fields))["triple_id"] != r["triple_id"]] == []
+    assert len({r["triple_id"] for r in rows}) == len(rows)
+    for name in ("README.md", "REPORT.md"):
+        assert report.SAMPLE_TRIPLE in (ROOT / name).read_text(encoding="utf-8")
 
 
 def test_missing_rag_tables_stop_the_report(tmp_path):
