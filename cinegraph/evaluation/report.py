@@ -32,6 +32,15 @@ def reflection(path):
     return text.split(START)[1].split(END)[0].strip() or EMPTY
 
 
+def rag_tables(root):
+    """README의 RAG 방식 표 세 개. 두 문서가 어긋나지 않도록 README 한 곳에서만 고친다."""
+    section = (root / "README.md").read_text(encoding="utf-8").partition("## 사용한 RAG 방식\n")[2].split("\n## ")[0]
+    found = [t.strip() for t in re.findall(r"(?:^\|.*\n?)+", section, re.M)]
+    if len(found) != 3:
+        raise ValueError("README.md의 '사용한 RAG 방식'에서 표 세 개를 찾지 못했습니다.")
+    return found
+
+
 def broken_links(text, root):
     """문서에 적은 상대 경로 가운데 실제로 없는 것."""
     found = re.findall(r"\]\(([^)#\s]+)", text)
@@ -76,6 +85,7 @@ def build_report(root=build.ROOT, mermaid=None):
     with (root / "output/graph-stats.csv").open(encoding="utf-8-sig") as f:
         view = list(csv.DictReader(f))
     note = reflection(root / "REPORT.md")
+    examples, types, versions = rag_tables(root)
     by = {(r["id"], r["graph_version"]): r for r in rows}
     ids = list(dict.fromkeys(r["id"] for r in rows))
     human = lambda r: r["human_verdict"] + (" (재검토)" if r["review_status"] == verdicts.REVIEW else "") if r["human_verdict"] else "판정 대기"
@@ -160,6 +170,26 @@ def build_report(root=build.ROOT, mermaid=None):
 - **역할.** 편수, 순위, 경로는 Python이 계산하고 모델은 설명만 쓴다.
 
 자세한 내용: [docs/AGENT.md](docs/AGENT.md)
+
+### 사용한 RAG 방식
+
+지식 그래프 조회를 중심으로 하이브리드 문서 검색을 더한 **Agentic GraphRAG**다. 에이전트가 질문에 맞는 방법을 고르고, 근거를 확인한 뒤 답한다.
+
+**질문별 예문.** V9를 실제로 실행한 결과이며 답변은 핵심만 줄였다.
+
+{examples}
+
+**RAG 타입 종합표.** RAG 타입에는 공식 목록이 없고 서로 겹치기도 한다. 쓰지 않은 타입의 예문은 이해를 돕기 위한 것이며, 이 프로그램이 답하는 질문이 아니다.
+
+{types}
+
+- AI Agent Harness는 RAG를 실행하고 관리하는 틀이고, CAG는 RAG를 대신하는 방법이다.
+- Self-RAG는 학습한 모델이 스스로 평가하는 방식이다. 여기서는 학습 없이 Python 코드로 대조하며, 문장의 뜻까지 확인하지는 못한다.
+- 재검색으로 답을 찾아낸 경우는 모의 테스트에서만 확인했다. 실제 질문에서는 아직 없다.
+
+**버전별 발전 과정.** 버전별 검색 측정값은 5장에 있다.
+
+{versions}
 
 ## 5. 확인 결과
 

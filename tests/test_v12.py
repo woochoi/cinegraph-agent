@@ -40,6 +40,21 @@ def test_report_keeps_reflection_and_human_verdicts(copy):
     assert report.broken_links(text, copy) == []
 
 
+@pytest.mark.data
+def test_report_shows_the_same_rag_tables_as_readme(copy):
+    report.write(copy, "graph TD;")
+    text = (copy / "REPORT.md").read_text(encoding="utf-8")
+    tables = report.rag_tables(copy)
+    assert [t.count("\n") - 1 for t in tables] == [9, 18, 10]
+    assert all(t in text for t in tables)
+
+
+def test_missing_rag_tables_stop_the_report(tmp_path):
+    (tmp_path / "README.md").write_text("## 사용한 RAG 방식\n\n표 없음\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="RAG"):
+        report.rag_tables(tmp_path)
+
+
 def test_broken_markers_stop_the_overwrite(tmp_path):
     file = tmp_path / "REPORT.md"
     file.write_text("사용자가 표시를 지우고 쓴 글", encoding="utf-8")
