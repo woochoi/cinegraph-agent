@@ -17,6 +17,8 @@
 준비물: Python 3.12, [Ollama](https://ollama.com). 확인한 환경은 macOS(Apple Silicon, 메모리 24GB)이고, Windows와 Linux에서는 실행해 보지 않았습니다.
 
 ```bash
+git clone https://github.com/woochoi/cinegraph-agent.git
+cd cinegraph-agent
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

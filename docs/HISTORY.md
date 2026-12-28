@@ -241,3 +241,14 @@
 - 결과: `.env`, 교안 PDF, 백업, 가상환경은 빠졌다. 키 값, 개인 경로, 이메일은 찾지 못했다.
 - 변경 파일: `.git/`, `docs/HISTORY.md`, `docs/PROGRESS.md`
 - 남은 일: GitHub 저장소 이름과 공개 여부를 정해 올리고, 사용자가 주소를 제출한다.
+
+## 24. GitHub 공개
+
+- 상태: 완료 · 2026-12-28 19:25 ~ 19:26
+- 요청: 공개 저장소로 올린다.
+- 할 일: `woochoi/cinegraph-agent` 공개 저장소를 만들어 올리고, 로그인 없이 열리는지와 그림이 보이는지 확인
+- 한 일: 공개 저장소 https://github.com/woochoi/cinegraph-agent 를 만들어 올렸다. 로그인 정보 없이 복제하고 GitHub 화면에서 보고서를 확인했다.
+- 결과: 파일 216개가 복제됐다. 보고서의 그림 3개, 표, 흐름도, 회고가 보인다.
+- 문제와 해결: 어두운 화면에서 흐름도 글자가 바탕과 비슷해 읽기 어려웠다. 글자색을 어둡게 고정했다. README에 복제 명령을 더하고 점검표에 공개 확인 결과를 넣어 다시 올렸다.
+- 변경 파일: `cinegraph/agent/service.py`, `cinegraph/evaluation/report.py`, `output/publish-check.json`, `README.md`, `REPORT.md`, `docs/`
+- 남은 일: 사용자가 과제 페이지에 주소를 제출한다.

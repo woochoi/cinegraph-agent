@@ -673,7 +673,8 @@ class Agent:
         return s
 
     def mermaid(self):
-        return self.app.get_graph().draw_mermaid()
+        # 어두운 화면에서도 읽히도록 밝은 상자에 어두운 글자를 쓴다
+        return re.sub(r"(classDef (?:default|last) .*)", r"\1,color:#1f2328", self.app.get_graph().draw_mermaid())
 
 
 @lru_cache(4)

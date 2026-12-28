@@ -50,9 +50,9 @@ graph TD;
 	verify -.-> __end__;
 	verify -.-> hold;
 	hold --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2
+	classDef default fill:#f2f0ff,line-height:1.2,color:#1f2328
 	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+	classDef last fill:#bfb6fc,color:#1f2328
 ```
 
 ## 두 그래프의 차이

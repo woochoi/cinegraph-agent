@@ -114,9 +114,9 @@ graph TD;
 	verify -.-> __end__;
 	verify -.-> hold;
 	hold --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2
+	classDef default fill:#f2f0ff,line-height:1.2,color:#1f2328
 	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+	classDef last fill:#bfb6fc,color:#1f2328
 ```
 
 | 노드 | 하는 일 | State에 쓰는 값 |
@@ -251,7 +251,7 @@ graph TD;
 | 1. 구동과 제출물 | 입력부터 그래프 조회, 결과까지 오류 없이 실행 | 충족 | `output/runs/v9.jsonl`, `tests/test_app.py` |
 | 1. 구동과 제출물 | 화면에 조회한 삼중항이나 경로 표시 | 충족 | `app.py`, `output/demo.png` |
 | 1. 구동과 제출물 | 전체 실행 코드와 캡처가 담긴 REPORT.md | 충족 | `README.md`, `REPORT.md` |
-| 1. 구동과 제출물 | 채점자가 열 수 있는 GitHub 저장소 | 미확인 | 저장소 공개와 주소 제출은 만든 사람이 직접 한다 |
+| 1. 구동과 제출물 | 채점자가 열 수 있는 GitHub 저장소 | 충족 | https://github.com/woochoi/cinegraph-agent (2026-12-28 로그인 없이 복제 확인) |
 | 2. 스키마와 시각화 | 질문에서 이끌어 낸 변경 이유, 방법, 뺀 것의 대가 | 충족 | 2장, `docs/SCHEMA.md` |
 | 2. 스키마와 시각화 | 같은 조건의 인터랙티브 전후 비교와 개수 변화 | 충족 | `output/before.html`, `output/after.html`, `output/graph-stats.csv` |
 | 3. 확인 문항 | 기대 결과와 따라갈 관계를 적은 8문항 | 충족 | `data/checks.csv` |

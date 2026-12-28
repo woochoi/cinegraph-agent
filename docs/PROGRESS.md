@@ -18,7 +18,7 @@
 | P09 | PASS | `app.py`, `cinegraph/visualization/`, `output/before.html`, `output/after.html`, `output/graph-stats.csv`, `output/*.png` | 테스트 217개 통과, 실제 브라우저 확인 |  |
 | P10 | PASS | `cinegraph/evaluation/harness.py`, `verdicts.py`, `output/schema-results.csv`, `output/runs/schema.jsonl`, `output/service-results.csv` | `evaluate --suite schema` 16행, `--suite service` 16행, `pytest -q` 236개 통과 | 사용자 판정 16건 완료 |
 | P11 | PASS | `cinegraph/evaluation/performance.py`, `data/failures.json`, `output/eval/retrieval-comparison.json`, `output/eval/agent-comparison.json`, `tests/conftest.py`, `pytest.ini` | 기본 실행 245개 통과, 4개 건너뜀, 1개 알려진 실패. 통합 테스트 4개 통과 | F11, F15 남음 |
-| P12 | PASS | `README.md`, `REPORT.md`, `cinegraph/evaluation/report.py`, `tests/test_v12.py`, `.gitignore` | 새 가상환경 복제본에서 설치, 테스트, 그래프 재생성, 데모 실행 확인. 기본 실행 251개 통과, 4개 건너뜀, 1개 알려진 실패. 통합 테스트 4개 통과 | 사용자: GitHub 공개와 제출. 판정 16건과 회고는 REPORT.md에 반영함 |
+| P12 | PASS | `README.md`, `REPORT.md`, `cinegraph/evaluation/report.py`, `tests/test_v12.py`, `.gitignore` | 새 가상환경 복제본에서 설치, 테스트, 그래프 재생성, 데모 실행 확인. 기본 실행 251개 통과, 4개 건너뜀, 1개 알려진 실패. 통합 테스트 4개 통과 | 사용자: 과제 페이지에 주소 제출. GitHub 공개 완료, 판정 16건과 회고는 REPORT.md에 반영함 |
 
 ## 관찰 기록
 
