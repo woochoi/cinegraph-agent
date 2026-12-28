@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from cinegraph import doctor
+from cinegraph.agent.service import Agent
 from cinegraph.evaluation import report, verdicts
 from cinegraph.ingestion import extract
 
@@ -63,6 +64,15 @@ def test_flow_diagram_names_every_node_in_the_code(copy):
     assert len(nodes) == 13
     assert {n for n in nodes if n not in picture} == set()
     assert all(n in section for n in nodes)
+
+
+def test_detailed_diagram_has_every_connection_in_the_code():
+    """상세 그림의 선은 실행 그래프의 연결과 하나도 다르지 않아야 한다."""
+    picture = (ROOT / "docs/diagrams/agent-flow-detail.html").read_text(encoding="utf-8")
+    drawn = re.findall(r'data-from="(\w+)" data-to="(\w+)"', picture)
+    real = {(e.source, e.target) for e in Agent().app.get_graph().edges}
+    assert len(drawn) == len(set(drawn)) == 26
+    assert set(drawn) == real
 
 
 @pytest.mark.data

@@ -1,6 +1,16 @@
 # 에이전트 실행 구조 (V7~V9)
 
-`cinegraph/agent/service.py`의 `Agent.compile()`이 LangGraph `StateGraph`를 만든다. CLI와 앞으로 만들 UI는 모두 `invoke(question, session)`을 부른다. 아래 그림은 컴파일한 그래프에서 뽑은 것이다.
+`cinegraph/agent/service.py`의 `Agent.compile()`이 LangGraph `StateGraph`를 만든다. CLI와 앞으로 만들 UI는 모두 `invoke(question, session)`을 부른다.
+
+![질문 분석부터 답변이나 보류까지 노드 13개와 연결 26개를 조건과 함께 그린 상세 흐름도](diagrams/agent-flow-detail.png)
+
+노드 13개와 연결 26개를 모두 그렸다. 선 옆의 글은 그 길로 가는 조건이고, 괄호나 영문은 코드의 `status` 값이다. 재검색을 한 뒤에도 근거가 모자라면 `check`가 다음처럼 정한다.
+
+- 문서 검색: `empty`로 보류한다.
+- 나눠서 찾기: 일부라도 찾았으면 `ok`로 답하고 못 찾은 부분을 알린다. 모두 못 찾았으면 `empty`로 보류한다.
+- 그래프 조회: 원문에서 근거를 확인하지 못하면 `unverified`로 보류한다.
+
+아래는 컴파일한 그래프에서 자동으로 뽑은 그림이다. 위 그림이 코드와 같은지는 `tests/test_v12.py`가 확인한다.
 
 ```mermaid
 ---
