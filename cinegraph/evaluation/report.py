@@ -73,12 +73,9 @@ def criteria(root, rows, wrote_reflection):
     ]
 
 
-def build_report(root=build.ROOT, mermaid=None):
+def build_report(root=build.ROOT):
     root = Path(root)
     load = lambda name: json.loads((root / name).read_text(encoding="utf-8"))
-    if mermaid is None:
-        from cinegraph.agent.service import get_agent
-        mermaid = get_agent().mermaid()
     rows = verdicts.merge(verdicts.read(root / "output"), root / "output")
     stats, meta, count = load("output/graph/g1-stats.json"), load("data/triples/extraction-meta.json"), load("data/manifest.json")["count"]
     search, agent, failures = load("output/eval/retrieval-comparison.json"), load("output/eval/agent-comparison.json"), load("data/failures.json")
@@ -148,11 +145,11 @@ def build_report(root=build.ROOT, mermaid=None):
 
 ## 4. 에이전트 구조
 
-아래 그림은 실행 코드의 LangGraph에서 뽑았다.
+질문 하나가 답변이나 보류로 끝나기까지의 흐름이다. 작은 글자는 코드의 노드 이름이다.
 
-```mermaid
-{mermaid.strip()}
-```
+![질문을 정리해 답할 수 있는지 판단하고, 그래프 조회, 문서 검색, 나눠서 찾기 가운데 하나로 근거를 찾은 뒤, 충분하면 대조한 답변을 내고 모자라면 한 번 더 찾거나 보류하는 흐름도](docs/diagrams/agent-flow.png)
+
+읽기 쉽게 줄인 그림이다. 원문 근거를 다시 읽는 `evidence_lookup`은 그래프 조회와 근거 확인 사이에서 실행되고, 점선이 `retry`다. 실행 코드의 LangGraph에서 뽑은 전체 그림은 [docs/AGENT.md](docs/AGENT.md)에 있다.
 
 {table(["노드", "하는 일", "State에 쓰는 값"], [
     ("parse, resolve", "질문을 정리하고 이름을 그래프 ID로 바꾼다", "rewritten_query, entities"),
@@ -256,9 +253,9 @@ def build_report(root=build.ROOT, mermaid=None):
     return "\n".join(parts), checks
 
 
-def write(root=build.ROOT, mermaid=None):
+def write(root=build.ROOT):
     root = Path(root)
-    text, checks = build_report(root, mermaid)
+    text, checks = build_report(root)
     draft = root / "REPORT.md.tmp"
     draft.write_text(text, encoding="utf-8")
     draft.replace(root / "REPORT.md")

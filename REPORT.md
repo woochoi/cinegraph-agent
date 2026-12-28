@@ -64,60 +64,11 @@
 
 ## 4. 에이전트 구조
 
-아래 그림은 실행 코드의 LangGraph에서 뽑았다.
+질문 하나가 답변이나 보류로 끝나기까지의 흐름이다. 작은 글자는 코드의 노드 이름이다.
 
-```mermaid
----
-config:
-  flowchart:
-    curve: linear
----
-graph TD;
-	__start__([<p>__start__</p>]):::first
-	parse(parse)
-	resolve(resolve)
-	route(route)
-	graph_search(graph_search)
-	text_search(text_search)
-	evidence_lookup(evidence_lookup)
-	make_plan(make_plan)
-	run_plan(run_plan)
-	check(check)
-	retry(retry)
-	compose(compose)
-	verify(verify)
-	hold(hold)
-	__end__([<p>__end__</p>]):::last
-	__start__ --> parse;
-	check -.-> compose;
-	check -.-> hold;
-	check -.-> retry;
-	compose --> verify;
-	evidence_lookup --> check;
-	graph_search -.-> check;
-	graph_search -.-> evidence_lookup;
-	make_plan -.-> run_plan;
-	make_plan -.-> text_search;
-	parse --> resolve;
-	resolve --> route;
-	retry -.-> evidence_lookup;
-	retry -.-> hold;
-	retry -.-> run_plan;
-	retry -.-> text_search;
-	route -.-> evidence_lookup;
-	route -.-> graph_search;
-	route -.-> hold;
-	route -.-> make_plan;
-	route -.-> text_search;
-	run_plan --> check;
-	text_search --> check;
-	verify -.-> __end__;
-	verify -.-> hold;
-	hold --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2,color:#1f2328
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc,color:#1f2328
-```
+![질문을 정리해 답할 수 있는지 판단하고, 그래프 조회, 문서 검색, 나눠서 찾기 가운데 하나로 근거를 찾은 뒤, 충분하면 대조한 답변을 내고 모자라면 한 번 더 찾거나 보류하는 흐름도](docs/diagrams/agent-flow.png)
+
+읽기 쉽게 줄인 그림이다. 원문 근거를 다시 읽는 `evidence_lookup`은 그래프 조회와 근거 확인 사이에서 실행되고, 점선이 `retry`다. 실행 코드의 LangGraph에서 뽑은 전체 그림은 [docs/AGENT.md](docs/AGENT.md)에 있다.
 
 | 노드 | 하는 일 | State에 쓰는 값 |
 |---|---|---|

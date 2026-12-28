@@ -1,4 +1,5 @@
 """보고서가 사람이 쓴 글과 판정을 지키는지, 새 환경에서 점검이 막히지 않는지 본다."""
+import re
 import shutil
 from pathlib import Path
 
@@ -25,14 +26,14 @@ def states(checks):
 
 @pytest.mark.data
 def test_report_keeps_reflection_and_human_verdicts(copy):
-    first = report.write(copy, "graph TD;")
+    first = report.write(copy)
     assert states(first)["답변을 직접 판정"] == states(first)["회고 작성"] == "미충족"
     file = copy / "REPORT.md"
     file.write_text(file.read_text(encoding="utf-8").replace(report.EMPTY, "직접 쓴 회고 | 두 번째"), encoding="utf-8")
     for r in verdicts.read(copy / "output"):
         verdicts.save(verdicts.key(r), "일부 맞음", "직접 읽음", copy / "output")
     saved = (copy / "output/human-verdicts.jsonl").read_bytes()
-    second = report.write(copy, "graph TD;")
+    second = report.write(copy)
     text = file.read_text(encoding="utf-8")
     assert "직접 쓴 회고 | 두 번째" in text and "일부 맞음 → 일부 맞음" in text and "판정 대기" not in text
     assert states(second)["답변을 직접 판정"] == states(second)["회고 작성"] == "충족"
@@ -42,11 +43,24 @@ def test_report_keeps_reflection_and_human_verdicts(copy):
 
 @pytest.mark.data
 def test_report_shows_the_same_rag_tables_as_readme(copy):
-    report.write(copy, "graph TD;")
+    report.write(copy)
     text = (copy / "REPORT.md").read_text(encoding="utf-8")
     tables = report.rag_tables(copy)
     assert [t.count("\n") - 1 for t in tables] == [9, 18, 10]
     assert all(t in text for t in tables)
+
+
+@pytest.mark.data
+def test_flow_diagram_names_every_node_in_the_code(copy):
+    """그림은 손으로 그렸다. 코드에 노드를 더하거나 이름을 바꾸면 그림과 설명도 고치도록 알린다."""
+    source = (ROOT / "cinegraph/agent/service.py").read_text(encoding="utf-8")
+    nodes = set(re.findall(r'add_(?:conditional_)?edges?\("(\w+)"', source))
+    picture = (ROOT / "docs/diagrams/agent-flow.html").read_text(encoding="utf-8")
+    report.write(copy)
+    section = (copy / "REPORT.md").read_text(encoding="utf-8").split("## 4. ")[1].split("### ")[0]
+    assert len(nodes) == 13
+    assert {n for n in nodes if n not in picture} == {"evidence_lookup", "retry"}
+    assert all(n in section for n in nodes)
 
 
 def test_missing_rag_tables_stop_the_report(tmp_path):
