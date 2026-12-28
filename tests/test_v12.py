@@ -59,7 +59,7 @@ def test_flow_diagram_names_every_node_in_the_code(copy):
     report.write(copy)
     section = (copy / "REPORT.md").read_text(encoding="utf-8").split("## 4. ")[1].split("### ")[0]
     assert len(nodes) == 13
-    assert {n for n in nodes if n not in picture} == {"evidence_lookup", "retry"}
+    assert {n for n in nodes if n not in picture} == set()
     assert all(n in section for n in nodes)
 
 

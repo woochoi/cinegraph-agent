@@ -147,9 +147,9 @@ def build_report(root=build.ROOT):
 
 질문 하나가 답변이나 보류로 끝나기까지의 흐름이다. 작은 글자는 코드의 노드 이름이다.
 
-![질문을 정리해 답할 수 있는지 판단하고, 그래프 조회, 문서 검색, 나눠서 찾기 가운데 하나로 근거를 찾은 뒤, 충분하면 대조한 답변을 내고 모자라면 한 번 더 찾거나 보류하는 흐름도](docs/diagrams/agent-flow.png)
+![질문을 정리해 답할 수 있는지 판단하고, 그래프 조회, 근거 재확인, 문서 검색, 나눠서 찾기 가운데 맞는 방법으로 근거를 찾은 뒤, 충분하면 대조한 답변을 내고 모자라면 한 번 더 찾거나 보류하는 흐름도](docs/diagrams/agent-flow.png)
 
-읽기 쉽게 줄인 그림이다. 원문 근거를 다시 읽는 `evidence_lookup`은 그래프 조회와 근거 확인 사이에서 실행되고, 점선이 `retry`다. 실행 코드의 LangGraph에서 뽑은 전체 그림은 [docs/AGENT.md](docs/AGENT.md)에 있다.
+아래 표의 노드 13개가 모두 있다. 점선은 필요할 때만 지나는 길이다. 읽기 쉽도록 세부 연결은 줄였고, 노드 사이의 모든 연결은 실행 코드의 LangGraph에서 뽑은 [docs/AGENT.md](docs/AGENT.md)의 그림에 있다.
 
 {table(["노드", "하는 일", "State에 쓰는 값"], [
     ("parse, resolve", "질문을 정리하고 이름을 그래프 ID로 바꾼다", "rewritten_query, entities"),
