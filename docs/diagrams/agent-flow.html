@@ -8,10 +8,10 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --color-paper:   #f5f5f5;
-      --color-ink:     #2d3142;
-      --color-muted:   #4f5d75;
-      --color-accent:  #bf4520;
+      --color-paper:   #f5f9fc;
+      --color-ink:     #142844;
+      --color-muted:   #647387;
+      --color-accent:  #aa4135;
       --font-sans:     'Geist', system-ui, sans-serif;
       --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
       --font-mono:     'Geist Mono', ui-monospace, monospace;
@@ -70,79 +70,87 @@
     <p class="eyebrow">Flowchart · CineGraph AI</p>
     <h1>CineGraph AI가 질문에 답하는 과정</h1>
     <div class="diagram-container">
-      <svg viewBox="0 0 960 908" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="agent-flow-title agent-flow-desc">
+      <svg viewBox="0 0 960 948" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="agent-flow-title agent-flow-desc">
 <title id="agent-flow-title">CineGraph AI가 질문에 답하는 과정</title>
 <desc id="agent-flow-desc">질문을 정리해 답할 수 있으면 그래프 조회, 근거 재확인, 문서 검색, 나눠서 찾기 가운데 맞는 방법으로 근거를 찾고, 충분하면 대조한 답변을 내고 부족하면 한 번 더 찾은 뒤 보류하는 흐름도</desc>
-<defs><marker id="agent-flow-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker></defs>
-<rect width="100%" height="100%" fill="#f5f5f5"/>
-<rect x="40" y="24" width="664" height="232" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-<text x="60" y="52" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">질문 이해</text>
-<rect x="40" y="292" width="664" height="156" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-<text x="60" y="320" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">찾기: 질문에 맞는 방법을 고른다</text>
-<rect x="40" y="480" width="880" height="404" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-<text x="60" y="508" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">확인과 답변</text>
-<path d="M372,96 V128" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M372,240 V292" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M372,448 V536" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M372,648 V696" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M372,768 V816" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M188,382 H220" fill="none" stroke="#4f5d75" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#agent-flow-arrow)"/>
-<path d="M228,592 H188" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M160,556 V448" fill="none" stroke="#4f5d75" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#agent-flow-arrow)"/>
-<path d="M516,184 H812 Q820,184 820,192 V544" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M516,592 H740" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<path d="M492,732 H812 Q820,732 820,724 V640" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#agent-flow-arrow)"/>
-<rect x="384" y="264" width="32" height="20" rx="2" fill="#f5f5f5"/>
-<text x="400" y="279" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">예</text>
-<rect x="734" y="156" width="56" height="20" rx="2" fill="#f5f5f5"/>
-<text x="762" y="171" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">아니요</text>
-<rect x="384" y="662" width="32" height="20" rx="2" fill="#ececec"/>
-<text x="400" y="677" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">예</text>
-<rect x="384" y="782" width="40" height="20" rx="2" fill="#ececec"/>
-<text x="404" y="797" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">통과</text>
-<rect x="192" y="564" width="32" height="20" rx="2" fill="#ececec"/>
-<text x="208" y="579" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">부족</text>
-<rect x="576" y="564" width="104" height="20" rx="2" fill="#ececec"/>
-<text x="628" y="579" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거를 못 찾음</text>
-<rect x="620" y="704" width="72" height="20" rx="2" fill="#ececec"/>
-<text x="656" y="719" fill="#4f5d75" font-size="13" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">대조 실패</text>
-<rect x="268" y="40" width="208" height="56" rx="28" fill="#f5f5f5"/><rect x="268" y="40" width="208" height="56" rx="28" fill="rgba(79,93,117,0.10)" stroke="#4f5d75" stroke-width="1.25"/>
-<text x="372" y="65" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">질문 정리</text>
-<text x="372" y="84" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">parse · resolve</text>
-<polygon points="372,128 516,184 372,240 228,184" fill="#f5f5f5"/><polygon points="372,128 516,184 372,240 228,184" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
-<text x="372" y="184" fill="#2d3142" font-size="15" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답할 수 있는 질문인가?</text>
-<text x="372" y="204" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">route</text>
-<rect x="60" y="336" width="128" height="92" rx="6" fill="#f5f5f5"/><rect x="60" y="336" width="128" height="92" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="124" y="366" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">그래프 조회</text>
-<text x="124" y="389" fill="#4f5d75" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">관계, 편수, 경로</text>
-<text x="124" y="411" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">graph_search</text>
-<rect x="220" y="336" width="136" height="92" rx="6" fill="#f5f5f5"/><rect x="220" y="336" width="136" height="92" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="288" y="366" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거 재확인</text>
-<text x="288" y="389" fill="#4f5d75" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">원문 문장 찾기</text>
-<text x="288" y="411" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">evidence_lookup</text>
-<rect x="372" y="336" width="128" height="92" rx="6" fill="#f5f5f5"/><rect x="372" y="336" width="128" height="92" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="436" y="366" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">문서 검색</text>
-<text x="436" y="389" fill="#4f5d75" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">작품 내용</text>
-<text x="436" y="411" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">text_search</text>
-<rect x="516" y="336" width="168" height="92" rx="6" fill="#f5f5f5"/><rect x="516" y="336" width="168" height="92" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="600" y="366" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">나눠서 찾기</text>
-<text x="600" y="389" fill="#4f5d75" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">관계와 내용 모두</text>
-<text x="600" y="411" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">make_plan · run_plan</text>
-<polygon points="372,536 516,592 372,648 228,592" fill="#f5f5f5"/><polygon points="372,536 516,592 372,648 228,592" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5"/>
-<text x="372" y="592" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거가 충분한가?</text>
-<text x="372" y="612" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">check</text>
-<rect x="60" y="556" width="128" height="72" rx="6" fill="#f5f5f5"/><rect x="60" y="556" width="128" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="124" y="588" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">한 번 더 찾기</text>
-<text x="124" y="611" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">retry</text>
-<rect x="252" y="696" width="240" height="72" rx="6" fill="#f5f5f5"/><rect x="252" y="696" width="240" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.25"/>
-<text x="372" y="728" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답변 쓰고 근거와 대조</text>
-<text x="372" y="751" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">compose · verify</text>
-<rect x="268" y="816" width="208" height="48" rx="24" fill="#f5f5f5"/><rect x="268" y="816" width="208" height="48" rx="24" fill="rgba(79,93,117,0.10)" stroke="#4f5d75" stroke-width="1.25"/>
-<text x="372" y="845" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거를 붙인 답변</text>
-<rect x="740" y="544" width="160" height="96" rx="28" fill="#f5f5f5"/><rect x="740" y="544" width="160" height="96" rx="28" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1.25"/>
-<text x="820" y="578" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답변 보류</text>
-<text x="820" y="601" fill="#4f5d75" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">이유를 알린다</text>
-<text x="820" y="622" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">hold</text>
+<defs><marker id="agent-flow-line" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#647387"/></marker><marker id="agent-flow-retry" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a45607"/></marker><marker id="agent-flow-hold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#aa4135"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f9fc"/>
+<rect x="40" y="24" width="664" height="232" rx="8" fill="#eaf0f6" stroke="#d0dbe6" stroke-width="1"/>
+<text x="60" y="52" fill="#142844" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">질문 이해</text>
+<rect x="40" y="292" width="664" height="156" rx="8" fill="#eaf0f6" stroke="#d0dbe6" stroke-width="1"/>
+<text x="60" y="320" fill="#142844" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">찾기: 질문에 맞는 방법을 고른다</text>
+<rect x="40" y="480" width="880" height="404" rx="8" fill="#eaf0f6" stroke="#d0dbe6" stroke-width="1"/>
+<text x="60" y="508" fill="#142844" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">확인과 답변</text>
+<path d="M372,96 V128" fill="none" stroke="#647387" stroke-width="1.75" marker-end="url(#agent-flow-line)"/>
+<path d="M372,240 V292" fill="none" stroke="#647387" stroke-width="1.75" marker-end="url(#agent-flow-line)"/>
+<path d="M372,448 V536" fill="none" stroke="#647387" stroke-width="1.75" marker-end="url(#agent-flow-line)"/>
+<path d="M372,648 V696" fill="none" stroke="#647387" stroke-width="1.75" marker-end="url(#agent-flow-line)"/>
+<path d="M372,768 V816" fill="none" stroke="#647387" stroke-width="1.75" marker-end="url(#agent-flow-line)"/>
+<path d="M188,382 H220" fill="none" stroke="#647387" stroke-width="1.75" stroke-dasharray="5,4" marker-end="url(#agent-flow-line)"/>
+<path d="M228,592 H188" fill="none" stroke="#a45607" stroke-width="1.75" marker-end="url(#agent-flow-retry)"/>
+<path d="M160,556 V448" fill="none" stroke="#a45607" stroke-width="1.75" stroke-dasharray="5,4" marker-end="url(#agent-flow-retry)"/>
+<path d="M516,184 H812 Q820,184 820,192 V544" fill="none" stroke="#aa4135" stroke-width="1.75" marker-end="url(#agent-flow-hold)"/>
+<path d="M516,592 H740" fill="none" stroke="#aa4135" stroke-width="1.75" marker-end="url(#agent-flow-hold)"/>
+<path d="M492,732 H812 Q820,732 820,724 V640" fill="none" stroke="#aa4135" stroke-width="1.75" marker-end="url(#agent-flow-hold)"/>
+<rect x="384" y="264" width="32" height="20" rx="2" fill="#f5f9fc"/>
+<text x="400" y="279" fill="#536478" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">예</text>
+<rect x="734" y="156" width="56" height="20" rx="2" fill="#f5f9fc"/>
+<text x="762" y="171" fill="#aa4135" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">아니요</text>
+<rect x="384" y="662" width="32" height="20" rx="2" fill="#eaf0f6"/>
+<text x="400" y="677" fill="#536478" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">예</text>
+<rect x="384" y="782" width="40" height="20" rx="2" fill="#eaf0f6"/>
+<text x="404" y="797" fill="#536478" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">통과</text>
+<rect x="192" y="564" width="32" height="20" rx="2" fill="#eaf0f6"/>
+<text x="208" y="579" fill="#a45607" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">부족</text>
+<rect x="576" y="564" width="104" height="20" rx="2" fill="#eaf0f6"/>
+<text x="628" y="579" fill="#aa4135" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거를 못 찾음</text>
+<rect x="620" y="704" width="72" height="20" rx="2" fill="#eaf0f6"/>
+<text x="656" y="719" fill="#aa4135" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">대조 실패</text>
+<rect x="268" y="40" width="208" height="56" rx="28" fill="#f5f9fc"/><rect x="268" y="40" width="208" height="56" rx="28" fill="#ffffff" stroke="#235989" stroke-width="1.25"/>
+<text x="372" y="65" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">질문 정리</text>
+<text x="372" y="84" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">parse · resolve</text>
+<polygon points="372,128 516,184 372,240 228,184" fill="#f5f9fc"/><polygon points="372,128 516,184 372,240 228,184" fill="#f0ebff" stroke="#7045b3" stroke-width="1.5"/>
+<text x="372" y="184" fill="#142844" font-size="15" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답할 수 있는 질문인가?</text>
+<text x="372" y="204" fill="#7045b3" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">route</text>
+<rect x="60" y="336" width="128" height="92" rx="8" fill="#f5f9fc"/><rect x="60" y="336" width="128" height="92" rx="8" fill="#ffffff" stroke="#235989" stroke-width="1.25"/>
+<text x="124" y="366" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">그래프 조회</text>
+<text x="124" y="389" fill="#536478" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">관계, 편수, 경로</text>
+<text x="124" y="411" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">graph_search</text>
+<rect x="220" y="336" width="136" height="92" rx="8" fill="#f5f9fc"/><rect x="220" y="336" width="136" height="92" rx="8" fill="#ffffff" stroke="#235989" stroke-width="1.25"/>
+<text x="288" y="366" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거 재확인</text>
+<text x="288" y="389" fill="#536478" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">원문 문장 찾기</text>
+<text x="288" y="411" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">evidence_lookup</text>
+<rect x="372" y="336" width="128" height="92" rx="8" fill="#f5f9fc"/><rect x="372" y="336" width="128" height="92" rx="8" fill="#ffffff" stroke="#235989" stroke-width="1.25"/>
+<text x="436" y="366" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">문서 검색</text>
+<text x="436" y="389" fill="#536478" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">작품 내용</text>
+<text x="436" y="411" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">text_search</text>
+<rect x="516" y="336" width="168" height="92" rx="8" fill="#f5f9fc"/><rect x="516" y="336" width="168" height="92" rx="8" fill="#f0ebff" stroke="#7045b3" stroke-width="1.25"/>
+<text x="600" y="366" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">나눠서 찾기</text>
+<text x="600" y="389" fill="#536478" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">관계와 내용 모두</text>
+<text x="600" y="411" fill="#7045b3" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">make_plan · run_plan</text>
+<polygon points="372,536 516,592 372,648 228,592" fill="#f5f9fc"/><polygon points="372,536 516,592 372,648 228,592" fill="#ffffff" stroke="#235989" stroke-width="1.5"/>
+<text x="372" y="592" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거가 충분한가?</text>
+<text x="372" y="612" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">check</text>
+<rect x="60" y="556" width="128" height="72" rx="8" fill="#f5f9fc"/><rect x="60" y="556" width="128" height="72" rx="8" fill="#ffffff" stroke="#235989" stroke-width="1.25"/>
+<text x="124" y="588" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">한 번 더 찾기</text>
+<text x="124" y="611" fill="#235989" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">retry</text>
+<rect x="252" y="696" width="240" height="72" rx="8" fill="#f5f9fc"/><rect x="252" y="696" width="240" height="72" rx="8" fill="#f0ebff" stroke="#7045b3" stroke-width="1.25"/>
+<text x="372" y="728" fill="#142844" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답변 쓰고 근거와 대조</text>
+<text x="372" y="751" fill="#7045b3" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">compose · verify</text>
+<rect x="268" y="816" width="208" height="48" rx="24" fill="#f5f9fc"/><rect x="268" y="816" width="208" height="48" rx="24" fill="#142844" stroke="#142844" stroke-width="1.25"/>
+<text x="372" y="845" fill="#ffffff" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">근거를 붙인 답변</text>
+<rect x="740" y="544" width="160" height="96" rx="36" fill="#f5f9fc"/><rect x="740" y="544" width="160" height="96" rx="36" fill="#aa4135" stroke="#aa4135" stroke-width="1.25"/>
+<text x="820" y="578" fill="#ffffff" font-size="16" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">답변 보류</text>
+<text x="820" y="601" fill="#ffffff" font-size="13" font-weight="400" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">이유를 알린다</text>
+<text x="820" y="622" fill="#ffffff" font-size="12" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">hold</text>
+<circle cx="46" cy="920" r="6" fill="#235989"/>
+<text x="59" y="925" fill="#235989" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">일반 처리</text>
+<circle cx="146" cy="920" r="6" fill="#7045b3"/>
+<text x="159" y="925" fill="#7045b3" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">LLM을 쓰는 단계 포함</text>
+<circle cx="326" cy="920" r="6" fill="#a45607"/>
+<text x="339" y="925" fill="#a45607" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">재시도</text>
+<circle cx="412" cy="920" r="6" fill="#aa4135"/>
+<text x="425" y="925" fill="#aa4135" font-size="14" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">보류</text>
 </svg>
     </div>
   </div>
